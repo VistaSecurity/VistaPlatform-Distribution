@@ -30,7 +30,7 @@ privacy notice for the trial email and the usage report is in
 
 Every release on this repository's Releases page is named `vX.Y.Z` and attaches
 the files below; take them all from the **same** release. The commands use
-`v6.1.0` as an example: substitute the release you are installing.
+`v7.0.0` as an example: substitute the release you are installing.
 
 > **Provided "as is", used at your own risk.** Before you deploy an agent, read
 > [DISCLAIMER.md](DISCLAIMER.md), in particular
@@ -42,7 +42,7 @@ the files below; take them all from the **same** release. The commands use
 ### Install
 
 ```bash
-VERSION=v6.1.0
+VERSION=v7.0.0
 mkdir vista && cd vista
 for f in compose.yaml env.example SHA256SUMS SHA256SUMS.sigstore.json; do
   curl -fsSLO "https://github.com/VistaSecurity/VistaPlatform-Distribution/releases/download/${VERSION}/${f}"
@@ -134,6 +134,16 @@ them goes nowhere: rotate on first sign-in, then create your own platform
 administrator under a real address (**Staff & Access → Staff**).
 
 ### Upgrade
+
+> **7.0.0 is a fresh install: there is no upgrade from 6.x.** `db-migrate`
+> refuses a database written by a release before 7.0.0 and changes nothing, so
+> compose then starts none of the services. Keep what you need from 6.x (CBOM
+> artifacts, exported lists, a backup for reference), then install 7.0.0 into a
+> new directory, or remove the old install and its volumes first with
+> `docker compose down -v`. The
+> [7.0.0 release notes](https://docs.vistasecurity.io/releases/7.0.0/#700-is-a-fresh-install)
+> list what to export and what to set up again: licence, agents, credentials
+> and configuration. Releases after 7.0.0 upgrade from it as below.
 
 [Back up](#back-up-and-restore) first, then replace `compose.yaml` with the next
 release's (verified as above) and start again; keep `.env`:
@@ -279,7 +289,7 @@ prerequisites the chart does not install, a values file to start from
 the chart's signature, and the upgrade rule (`pg_dump` first). In short:
 
 ```bash
-helm install vista oci://docker.io/vistasecurity/vistaplatform --version 6.1.0 \
+helm install vista oci://docker.io/vistasecurity/vistaplatform --version 7.0.0 \
   --namespace vista --create-namespace --values values-core.yaml
 ```
 
@@ -288,7 +298,7 @@ exactly which bytes run. From GHCR (the mirror carries every release from 6.0.0
 on), when Docker Hub refuses an anonymous pull:
 
 ```bash
-helm install vista oci://ghcr.io/vistasecurity/vistaplatform --version 6.1.0 \
+helm install vista oci://ghcr.io/vistasecurity/vistaplatform --version 7.0.0 \
   --namespace vista --create-namespace --values values-core.yaml --set image.registry=ghcr.io
 ```
 

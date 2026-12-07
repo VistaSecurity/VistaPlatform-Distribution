@@ -3,7 +3,7 @@
 The chart is published as an OCI artifact at
 `oci://docker.io/vistasecurity/vistaplatform`, mirrored with the same digest at
 `oci://ghcr.io/vistasecurity/vistaplatform`, one version per release (the
-release `v6.1.0` is chart version `6.1.0`). It is anonymous to pull, signed, and
+release `v7.0.0` is chart version `7.0.0`). It is anonymous to pull, signed, and
 pins every image it deploys by digest: the chart version you install decides
 exactly which bytes run. Nothing here needs the source code, a build or a
 `make` target. Without a licence the install runs as Vista Platform Core; a
@@ -20,7 +20,7 @@ licence (installed later, no reinstall) lifts it to its edition.
 > admin console follow the same registry. Or give the chart a Docker Hub
 > credential through `image.pullSecrets`.
 
-The commands use chart version `6.1.0` as an example: substitute the release
+The commands use chart version `7.0.0` as an example: substitute the release
 you install, and take every file from that one release.
 
 ## Prerequisites the chart does not install
@@ -74,20 +74,20 @@ Agent mTLS and the service mesh are always on. A values file that sets
    `VERIFY.md` of the release):
 
    ```bash
-   cosign verify docker.io/vistasecurity/vistaplatform:6.1.0 \
+   cosign verify docker.io/vistasecurity/vistaplatform:7.0.0 \
      --certificate-identity-regexp '^https://github\.com/VistaSecurity/VistaPlatform/\.github/workflows/release-customer\.yml@refs/tags/v[0-9]+\.[0-9]+\.[0-9]+$' \
      --certificate-oidc-issuer https://token.actions.githubusercontent.com
    ```
 
 2. **Write your values.** Start from `values-core.example.yaml` (attached to
    every release and kept beside this page): replace the hostnames and the
-   cert-manager issuer. `helm show values oci://docker.io/vistasecurity/vistaplatform --version 6.1.0`
+   cert-manager issuer. `helm show values oci://docker.io/vistasecurity/vistaplatform --version 7.0.0`
    lists every setting with its default.
 
 3. **Install at the exact version:**
 
    ```bash
-   helm install vista oci://docker.io/vistasecurity/vistaplatform --version 6.1.0 \
+   helm install vista oci://docker.io/vistasecurity/vistaplatform --version 7.0.0 \
      --namespace vista --create-namespace --values values-core.yaml --wait --timeout 15m
    ```
 
@@ -145,7 +145,7 @@ cert-manager does not mint another:
 # and without metadata.uid, resourceVersion, creationTimestamp and namespace.
 kubectl create namespace vista
 kubectl -n vista apply -f platform-ca-secret.yaml
-helm install vista oci://docker.io/vistasecurity/vistaplatform --version 6.1.0 \
+helm install vista oci://docker.io/vistasecurity/vistaplatform --version 7.0.0 \
   --namespace vista --values values-core.yaml \
   --set serviceMtls.platformCa.externalCaSecretName=vista-platform-ca
 ```
@@ -169,6 +169,17 @@ Rehearse it on a spare cluster before you rely on it.
 
 ## Upgrade
 
+> **7.0.0 is a fresh install: there is no upgrade from 6.x.** The
+> `schema-migration` Job refuses a database written by a release before 7.0.0
+> and changes nothing; the pods of the release you are on keep serving, and
+> nothing is upgraded. Install 7.0.0 as a new release on a new database (or
+> uninstall the 6.x release and delete its PostgreSQL volume first), as
+> [Install](#install) describes. Do not click **Update** for 7.0.0 in a 6.x
+> admin console. The
+> [7.0.0 release notes](https://docs.vistasecurity.io/releases/7.0.0/#700-is-a-fresh-install)
+> list what to export first and what to set up again. Releases after 7.0.0
+> upgrade from it as below.
+
 **Back up the database first, every time.** The chart ships no backup tooling.
 A schema statement that fails against your data stops the migration
 half-applied, and restoring the backup is the way back (see [Back up and
@@ -182,7 +193,7 @@ kubectl -n vista exec postgres-0 -- pg_dump -U crypto_user -d crypto_inventory -
 notes, verify the new chart as above, and upgrade at its exact version:
 
 ```bash
-helm upgrade vista oci://docker.io/vistasecurity/vistaplatform --version 6.1.0 \
+helm upgrade vista oci://docker.io/vistasecurity/vistaplatform --version 7.0.0 \
   --namespace vista --reset-then-reuse-values --values values-core.yaml --wait --timeout 20m
 ```
 
