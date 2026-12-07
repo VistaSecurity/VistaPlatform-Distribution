@@ -28,6 +28,11 @@ repository, which is no longer public. Download buttons in consoles of 5.2.1
 and earlier point at files that no longer exist: upgrade. See the
 [clean-cut notice](NOTICE-2026-10.md).
 
+**7.0.0 is a fresh install.** There is no in-place upgrade from 6.x: install
+7.0.0 on a new database, as the Upgrade sections of [INSTALL.md](INSTALL.md#upgrade)
+and the [Helm guide](deploy/helm/README.md#upgrade) describe. Later 7.x
+releases upgrade from 7.0.0.
+
 ## Install
 
 | | What you get | Needs |

@@ -132,3 +132,42 @@ request.
 Write to `sales@vistasecurity.io` about a trial or a licence, to stop us
 contacting you, or to have your contact details removed. Report a security problem as [SECURITY.md](SECURITY.md)
 describes.
+
+## Data the AI assistant sends
+
+This note covers what the AI assistant sends from an install, and to whom. The
+assistant is included with a paid Vista Platform licence and during a trial;
+Vista Platform Core does not run it. Vista Security does not receive what the
+assistant sends: a question goes from your install to the AI provider your
+organization, or whoever runs the install, configured.
+
+The console states it on **Settings → AI assistant → What the assistant
+sends**, where "this page" is that page:
+
+> The assistant sends your question, a summary of your inventory's counts, and
+> the fields listed on this page from the records it looks up, to the AI
+> provider your organization configured. It never sends secrets, key material,
+> free-text notes or people's contact details. When the provider is a
+> third-party service, hostnames, addresses and names are replaced by
+> placeholders before they are sent and restored in the answer. To keep
+> everything inside your own environment, point the assistant at a model you
+> run yourself.
+
+Your question itself is sent as you typed it: placeholders replace the
+hostnames, addresses and names the assistant reads from your records, not words
+you type. With conversation history on, a follow-up also sends the previous
+questions of the conversation and the cited answers to them.
+
+The operator of an install can turn placeholders off for a third-party provider; the page then says so.
+
+- **Who receives it:** the provider your organization or the operator of the
+  install configured. What that provider does with it is governed by your
+  agreement with that provider, not by these terms.
+- **What the install keeps:** for each question, the question, its answer and
+  a record of what was sent (provider, model, which fields, how many rows,
+  tokens), never the rows themselves. They are kept for 24 hours when
+  conversation history is off, and with the conversation when it is on. The
+  audit trail keeps the question's text only if your organization turns on
+  **Record the questions we send**.
+- **Turning it off:** your organization can turn the assistant off on the same
+  page; nothing is then sent on its behalf by any AI capability.

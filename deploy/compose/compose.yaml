@@ -18,7 +18,7 @@
 
 services:
   postgres:
-    image: postgres:17.11-alpine3.24
+    image: postgres:17.12-alpine3.24
     environment:
       POSTGRES_DB: crypto_inventory
       POSTGRES_USER: crypto_user
@@ -36,7 +36,7 @@ services:
       start_period: 30s
     restart: unless-stopped
   redis:
-    image: valkey/valkey:8.1.10-alpine
+    image: valkey/valkey:8.1.12-alpine
     command: valkey-server --dbfilename valkey-dump.rdb --appenddirname valkey-appendonlydir --appendonly yes --requirepass ${REDIS_PASSWORD:?Set REDIS_PASSWORD in .env}
     volumes:
       - redis_data:/data
@@ -52,7 +52,7 @@ services:
       retries: 6
     restart: unless-stopped
   nats:
-    image: nats:2.14.8-alpine3.22
+    image: nats:2.14.10-alpine3.22
     command:
       - -js
       - -m
@@ -81,7 +81,7 @@ services:
       - schema-sql-__VISTA_VERSION__:/sql
     restart: "no"
   db-migrate:
-    image: postgres:17.11-alpine3.24
+    image: postgres:17.12-alpine3.24
     environment:
       PGHOST: postgres
       PGPORT: "5432"
@@ -768,23 +768,17 @@ configs:
               - rewrite-auth-service-api-v1-health
               - retry
             priority: 950
-          auth_sso_providers_v1:
-            rule: Path(`/api/v1/auth-service/auth/sso/providers`)
+          auth_oauth_well_known:
+            rule: Path(`/.well-known/oauth-authorization-server`)
             entryPoints: *a1
             service: auth_service
-            middlewares: &a2
+            middlewares: &a3
               - cors-headers
               - strip-backend-cors
               - security-headers
               - compress
               - body-size-limit
               - retry
-            priority: 200
-          auth_oauth_well_known:
-            rule: Path(`/.well-known/oauth-authorization-server`)
-            entryPoints: *a1
-            service: auth_service
-            middlewares: *a2
             priority: 9000
           inventory_service_v1:
             rule: PathPrefix(`/api/v1/inventory-service/`)
@@ -812,7 +806,7 @@ configs:
               PathRegexp(`^/api/v1/inventory-service/discovery/jobs/[^/]+/import$$`)
             entryPoints: *a1
             service: inventory_service_extended
-            middlewares: &a3
+            middlewares: &a2
               - cors-headers
               - strip-backend-cors
               - security-headers
@@ -909,7 +903,7 @@ configs:
             rule: PathPrefix(`/api/v1/discovery/`)
             entryPoints: *a1
             service: cluster_sensor_service
-            middlewares: *a3
+            middlewares: *a2
             priority: 110
           admin_service_v1:
             rule: PathPrefix(`/api/v1/admin-service/`)
@@ -1083,7 +1077,7 @@ configs:
             rule: Path(`/.well-known/oauth-protected-resource`) || PathPrefix(`/.well-known/oauth-protected-resource/`)
             entryPoints: *a1
             service: mcp_service
-            middlewares: *a2
+            middlewares: *a3
             priority: 9000
           maintenance_service_v1:
             rule: PathPrefix(`/api/v1/maintenance-service/`)
@@ -1175,19 +1169,6 @@ configs:
               - retry
               - v2-to-v1-auth-service
             priority: 100
-          auth_sso_providers_v2:
-            rule: Path(`/api/v2/auth-service/auth/sso/providers`)
-            entryPoints: *a1
-            service: auth_service
-            middlewares:
-              - cors-headers
-              - strip-backend-cors
-              - security-headers
-              - compress
-              - body-size-limit
-              - retry
-              - v2-to-v1-auth-service
-            priority: 200
           compliance_engine_v2:
             rule: PathPrefix(`/api/v2/compliance-engine/`)
             entryPoints: *a1
@@ -1551,6 +1532,20 @@ configs:
             rule: (PathPrefix(`/api/v2/compliance-engine/internal/`) || Path(`/api/v2/compliance-engine/internal`))
             entryPoints: *a1
             service: compliance_engine
+            middlewares:
+              - deny-internal-plane
+            priority: 900
+          deny_internal_v1_cbom_service_internal:
+            rule: (PathPrefix(`/api/v1/cbom-service/internal/`) || Path(`/api/v1/cbom-service/internal`))
+            entryPoints: *a1
+            service: cbom_service
+            middlewares:
+              - deny-internal-plane
+            priority: 900
+          deny_internal_v2_cbom_service_internal:
+            rule: (PathPrefix(`/api/v2/cbom-service/internal/`) || Path(`/api/v2/cbom-service/internal`))
+            entryPoints: *a1
+            service: cbom_service
             middlewares:
               - deny-internal-plane
             priority: 900
@@ -2008,6 +2003,8 @@ configs:
                 - X-Tenant-ID
                 - X-User-ID
                 - X-CSRF-Token
+                - X-SBOM-Upload-ID
+                - X-Observed-At
               accessControlAllowCredentials: true
               accessControlMaxAge: 86400
               addVaryHeader: true
