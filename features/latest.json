@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
   "release": {
-    "tag": "v6.1.0",
-    "commit": "115ca9372d86834c4d2bd0a8a71b81226b1e6fc8",
-    "published_at": "2026-11-24T18:18:59Z",
-    "url": "https://github.com/VistaSecurity/VistaPlatform-Distribution/releases/tag/v6.1.0"
+    "tag": "v7.0.0",
+    "commit": "4709ba5eb03c177d4204f259548fdb71a3a44376",
+    "published_at": "2026-12-05T18:57:26Z",
+    "url": "https://github.com/VistaSecurity/VistaPlatform-Distribution/releases/tag/v7.0.0"
   },
-  "generated_at": "2026-11-24T18:18:59Z",
-  "run_url": "https://github.com/VistaSecurity/VistaPlatform-Distribution/releases/tag/v6.1.0",
+  "generated_at": "2026-12-05T18:57:26Z",
+  "run_url": "https://github.com/VistaSecurity/VistaPlatform-Distribution/releases/tag/v7.0.0",
   "groups": [
     {
       "id": "deploy_operate",
@@ -284,6 +284,96 @@
       "docs_url": "https://docs.vistasecurity.io/features/certificate-chain-management/"
     },
     {
+      "id": "host_crypto_inventory",
+      "group": "discover_inventory",
+      "name": "Host crypto inventory",
+      "summary": "A device agent lists a host's keys, keystores, certificates, crypto settings and disk protection. Posture only, never key material; judged by your policy.",
+      "status": "available",
+      "edition": "core",
+      "docs_url": "https://docs.vistasecurity.io/inventory/host-crypto/"
+    },
+    {
+      "id": "code_cbom_import",
+      "group": "discover_inventory",
+      "name": "CBOM import for application code",
+      "summary": "Upload a CycloneDX 1.6/1.7 CBOM to record the algorithms, protocols and certificates an application's code uses, with file and line. Never key values.",
+      "status": "available",
+      "edition": "core",
+      "docs_url": "https://docs.vistasecurity.io/features/code-cryptography/"
+    },
+    {
+      "id": "code_sarif_pipeline_upload",
+      "group": "discover_inventory",
+      "name": "SARIF import and pipeline upload",
+      "summary": "Build pipelines send CBOM, SBOM or SARIF files with an upload-only token; crypto findings from code scanners are kept with the tool's own state.",
+      "status": "available",
+      "edition": "core",
+      "docs_url": "https://docs.vistasecurity.io/features/code-cryptography/"
+    },
+    {
+      "id": "crypto_library_catalogue",
+      "group": "discover_inventory",
+      "name": "Crypto library catalogue",
+      "summary": "Crypto libraries among an application's SBOM dependencies, with sourced PQC support, FIPS validation and end-of-life facts for each version.",
+      "status": "available",
+      "edition": "core",
+      "docs_url": "https://docs.vistasecurity.io/features/code-cryptography/"
+    },
+    {
+      "id": "code_crypto_lens",
+      "group": "discover_inventory",
+      "name": "Code cryptography lens and Code tab",
+      "summary": "One list of the cryptography reported from your applications' code, and each application's Code tab with where every item sits.",
+      "status": "available",
+      "edition": "core",
+      "docs_url": "https://docs.vistasecurity.io/features/code-cryptography/"
+    },
+    {
+      "id": "service_cryptography",
+      "group": "discover_inventory",
+      "name": "Service cryptography",
+      "summary": "A Services lens and a service's Cryptography tab that rolls up its members' cryptography from code, host and wire, never showing a clean zero.",
+      "status": "available",
+      "edition": "core",
+      "docs_url": "https://docs.vistasecurity.io/features/service-cryptography/"
+    },
+    {
+      "id": "service_crypto_dashboard",
+      "group": "discover_inventory",
+      "name": "Service cryptography dashboard",
+      "summary": "Dashboard widgets for each service's code, host and wire evidence and for crypto libraries by PQC support, with a Service cryptography template.",
+      "status": "available",
+      "edition": "core",
+      "docs_url": "https://docs.vistasecurity.io/features/service-cryptography/"
+    },
+    {
+      "id": "service_cbom_scope",
+      "group": "evaluate_prove",
+      "name": "CBOM of one service",
+      "summary": "One click creates a Scope holding exactly a service's members, so a CBOM artifact can cover just that service.",
+      "status": "available",
+      "edition": "core",
+      "docs_url": "https://docs.vistasecurity.io/features/service-cryptography/"
+    },
+    {
+      "id": "service_membership_proposals",
+      "group": "discover_inventory",
+      "name": "Service membership proposals",
+      "summary": "An application's CBOM or SBOM proposes its service (by repository, then name) and the hosts running its package. A person decides in Approvals.",
+      "status": "available",
+      "edition": "core",
+      "docs_url": "https://docs.vistasecurity.io/features/service-cryptography/"
+    },
+    {
+      "id": "kubernetes_cluster_inventory",
+      "group": "discover_inventory",
+      "name": "Kubernetes cluster crypto inventory",
+      "summary": "Deploy a device agent and a sensor into a cluster to see its certificates, TLS endpoints, cert-manager and mesh mTLS by namespace and workload.",
+      "status": "in_progress",
+      "edition": "core",
+      "docs_url": "https://docs.vistasecurity.io/inventory/kubernetes-clusters/"
+    },
+    {
       "id": "certificate_trust",
       "group": "discover_inventory",
       "name": "Certificate trust",
@@ -512,7 +602,7 @@
       "id": "overview_site_map",
       "group": "discover_inventory",
       "name": "Overview site map",
-      "summary": "A world map of sites and cloud regions coloured by worst risk, with a drill-in per pin, estate counts and a Data quality card of gaps.",
+      "summary": "A world map of sites and cloud regions coloured by worst policy violation, with a drill-in per pin, estate counts and a Data quality card of gaps.",
       "status": "available",
       "edition": "core",
       "docs_url": "https://docs.vistasecurity.io/features/dashboard/"
@@ -707,10 +797,37 @@
       "docs_url": "https://docs.vistasecurity.io/features/ai-assistant/"
     },
     {
+      "id": "baseline_policy",
+      "group": "evaluate_prove",
+      "name": "Baseline security policy",
+      "summary": "Security Best Practices judges your inventory by default; change any control's severity or threshold, turn controls or the policy off.",
+      "status": "available",
+      "edition": "core",
+      "docs_url": "https://docs.vistasecurity.io/features/baseline-policy/"
+    },
+    {
+      "id": "policy_exceptions",
+      "group": "evaluate_prove",
+      "name": "Policy exceptions",
+      "summary": "Except the organization, a Scope or one asset from a control, with a reason and an optional end date; the fact stays shown.",
+      "status": "available",
+      "edition": "core",
+      "docs_url": "https://docs.vistasecurity.io/features/policy-exceptions/"
+    },
+    {
+      "id": "policy_alerts",
+      "group": "evaluate_prove",
+      "name": "Policy alerts",
+      "summary": "A failing control opens one alert per control per asset or cluster, listing the failing subjects, and resolves when they recover.",
+      "status": "available",
+      "edition": "core",
+      "docs_url": "https://docs.vistasecurity.io/features/remediation/"
+    },
+    {
       "id": "crypto_assessment",
       "group": "evaluate_prove",
-      "name": "Crypto risk assessment",
-      "summary": "Scores every crypto configuration against a standards-anchored algorithm catalogue.",
+      "name": "Cryptographic controls",
+      "summary": "Baseline controls judge TLS, ciphers, key sizes, certificates, host keys, databases and OT protocols; every finding names its control.",
       "status": "available",
       "edition": "core",
       "docs_url": "https://docs.vistasecurity.io/features/crypto-risks/"
@@ -737,7 +854,7 @@
       "id": "compliance_findings",
       "group": "evaluate_prove",
       "name": "Compliance frameworks and findings",
-      "summary": "Continuous evaluation against built-in frameworks, with findings for every failure.",
+      "summary": "Evaluation on every observed change and in full once a day against the frameworks you activate, with a finding per failing control and named control counts.",
       "status": "available",
       "edition": "core",
       "docs_url": "https://docs.vistasecurity.io/features/compliance-frameworks/"
@@ -746,7 +863,7 @@
       "id": "dcim_hygiene_controls",
       "group": "evaluate_prove",
       "name": "DCIM hygiene controls",
-      "summary": "Inventory Hygiene controls for racking, rack positions, stale planned and unconfirmed cables, untyped interfaces, duplicate addresses, warranty and support.",
+      "summary": "Baseline and Inventory Hygiene controls for racking, positions, stale and unconfirmed cables, untyped interfaces, duplicate addresses, warranty and support.",
       "status": "available",
       "edition": "core",
       "docs_url": "https://docs.vistasecurity.io/features/compliance-frameworks/"
@@ -764,7 +881,7 @@
       "id": "custom_policies",
       "group": "evaluate_prove",
       "name": "Custom compliance policies",
-      "summary": "Write your own frameworks, controls and measurement rules, evaluated against your inventory with findings and a score.",
+      "summary": "Write your own frameworks, controls and measurement rules, evaluated against your inventory with findings and named control counts.",
       "status": "available",
       "edition": "enterprise",
       "docs_url": null
@@ -856,6 +973,24 @@
       "name": "NetBox connector",
       "summary": "Pull sites, prefixes, VLANs and devices from NetBox and see where reality differs.",
       "status": "available",
+      "edition": "enterprise",
+      "docs_url": null
+    },
+    {
+      "id": "code_source_connections",
+      "group": "integrations",
+      "name": "GitHub, GitLab, SonarQube and JFrog code source connections",
+      "summary": "Collect dependencies, crypto scanner findings and secret or key locations from GitHub, GitLab, SonarQube and JFrog Xray on a schedule.",
+      "status": "available",
+      "edition": "enterprise",
+      "docs_url": null
+    },
+    {
+      "id": "code_source_further_connections",
+      "group": "integrations",
+      "name": "Further code source connections",
+      "summary": "Pull dependencies and cryptography findings from more code tools, such as Black Duck and Sonatype, once their APIs are confirmed.",
+      "status": "planned",
       "edition": "enterprise",
       "docs_url": null
     },
