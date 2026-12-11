@@ -1,0 +1,6574 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Product documentation for operating Vista.">
+      
+      
+      
+        <link rel="canonical" href="https://docs.vistasecurity.io/inventory/host-crypto/">
+      
+      
+        <link rel="prev" href="../device-types/">
+      
+      
+        <link rel="next" href="../import-export/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/vista-mark.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Host crypto inventory - Vista Documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/vista.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#host-crypto-inventory" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Vista Documentation" class="md-header__button md-logo" aria-label="Vista Documentation" data-md-component="logo">
+      
+  <img src="../../assets/images/vista-mark.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Vista Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Host crypto inventory
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Vista Documentation" class="md-nav__button md-logo" aria-label="Vista Documentation" data-md-component="logo">
+      
+  <img src="../../assets/images/vista-mark.svg" alt="logo">
+
+    </a>
+    Vista Documentation
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Customer Documentation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Concepts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../editions-and-allowances/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Editions and allowances
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../editions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Editions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../platform-overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../quick-start/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quick Start
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../security-posture/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How Vista Platform is Built and Shipped
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cbom
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Cbom
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../cbom/cbom-artifacts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CBOM Artifacts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../cbom/xbom/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bills of Materials — the four kinds
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" >
+        
+          
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Concepts
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Concepts
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../concepts/vocabulary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vocabulary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10" >
+        
+          
+          <label class="md-nav__link" for="__nav_10" id="__nav_10_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Features
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_10">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Features
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/SENSOR_REGISTRATION/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sensor &amp; Agent Registration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/active-scanning/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Automatic Active Scanning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/adding-assets-manually/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Adding Assets Manually
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/agent-and-sensor-settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Agent and sensor settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/ai-assistant/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI assistant
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/algorithm-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Algorithm Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/api-tokens-and-mcp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI Assistant Integration (MCP)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/asset-approval/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Approval Workflow
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/asset-classes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Classes and Identification Rules
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/asset-lifecycle-management/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Lifecycle Management
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/assets-and-crypto-configurations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Infrastructure Assets and Crypto Configurations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/aws-cloud-discovery/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AWS Cloud Resource Discovery
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/azure-cloud-discovery/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Azure Cloud Resource Discovery
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/baseline-policy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The baseline security policy (Security Best Practices)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/certificate-chain-management/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Certificate Chains
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/certificate-monitoring/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Certificate Monitoring
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/certificate-trust/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Certificate Trust
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/code-cryptography/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Code cryptography
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/compliance-frameworks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Compliance Framework Management
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/crypto-risks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cryptographic controls
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/cryptographic-keys/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cryptographic Keys
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/dashboard/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dashboards
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/device-interrogation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Device Interrogation Feature
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/discovery/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Discovery Feature
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/findings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Findings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/fortinet-device-interrogation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fortinet Device Interrogation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/framework-transparency/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Viewing Frameworks, Controls &amp; Measurements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/gcp-cloud-discovery/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    GCP Cloud Resource Discovery
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/getting-started/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started checklist
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/global-search/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Global search (⌘K)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/home-and-navigation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home and getting around the console
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/host-inventory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Host Inventory
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/identity-evidence/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset identity and discovery evidence
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/inventory-and-lenses/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inventory and Lenses
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/map/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The Map
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/member-invitations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inviting Members
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/operational-context/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Operational Context
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/page-local-exports/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Page-local Export
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/pcap-ingestion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PCAP File Ingestion
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/policy-exceptions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Policy exceptions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/query/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Query
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/relationships/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Relationships
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/remediation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Remediation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/roles-and-permissions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Roles and Permissions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/sbom/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    File Upload (SBOM)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/scopes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Scopes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/service-cryptography/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Service cryptography
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/spreadsheet-import/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Spreadsheet Import
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/third-party-and-external-connections/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Third-Party Systems and External Connections
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11" >
+        
+          
+          <label class="md-nav__link" for="__nav_11" id="__nav_11_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Guides
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_11_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_11">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Guides
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/audit-logging/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Audit Logging User Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/device-auto-discovery-troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Device Auto-Discovery Troubleshooting Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/device-interrogation-user-guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Device Interrogation User Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/host-classification/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Classification from host inventory
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/tenant-admin-guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tenant Administrator Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/tenant-user-guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tenant User Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_12" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_12" id="__nav_12_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inventory
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_12_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_12">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Inventory
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../business-units/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Business Units
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cabling/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cabling
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../changes-and-journal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Changes, journal and tags
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../circuits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Circuits
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../config-contexts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Config contexts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../contacts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contacts and images
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../custom-fields/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Custom fields
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../device-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Device types
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Host crypto inventory
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Host crypto inventory
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#where-to-find-it" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Where to find it
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#turning-it-on" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Turning it on
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Turning it on">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-settings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The settings
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-is-collected-and-what-never-is" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What is collected, and what never is
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#reading-the-host-crypto-tab" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reading the Host crypto tab
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Reading the Host crypto tab">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-header" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The header
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-sections" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The sections
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sections-the-agent-could-not-fully-read" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sections the agent could not fully read
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#a-value-that-resembles-key-material" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A value that resembles key material
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#keystore-states" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Keystore states
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#keys-and-keystores-across-hosts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Keys and keystores across hosts
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-it-is-judged" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How it is judged
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#items-that-are-removed" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Items that are removed
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#collecting-another-host-over-ssh" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Collecting another host over SSH
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-needs-elevated-access" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What needs elevated access
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#in-cbom-artifacts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        In CBOM artifacts
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#limits-and-known-gaps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Limits and known gaps
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        API
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../import-export/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Import and export (CSV)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../interfaces/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Interfaces
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../kubernetes-clusters/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kubernetes clusters
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../networks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Networks, VLANs and IP addresses (IPAM)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../power/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Power
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../racks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Racks and placement
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../saved-filters-and-export-templates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Saved filters and export templates
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sites/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sites and locations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../spares-and-rma/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Spares and RMA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../virtualization/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Virtualization
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../vpn/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    VPN tunnels
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../wireless/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wireless LANs and links
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_13" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../operate/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Operate
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_13" id="__nav_13_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_13_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_13">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Operate
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/catalogs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Platform catalogues and their feeds
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/compliance-refresh/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Compliance refresh
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/container-runtime-images/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Container runtime images (source of truth)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/data-retention/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data retention
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/installing-a-licence/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Installing and renewing a licence
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/maintenance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Maintenance in the Admin Console: Back Up, See What's New, Update
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/platform-admin-guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Platform Administrator Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/releases/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Releases &amp; Versioning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/starting-your-trial/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Starting your trial
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/startup-shutdown/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Service Startup and Shutdown Procedures
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/what-is-reported/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What is reported to Vista Security
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_13_13" >
+        
+          
+          <label class="md-nav__link" for="__nav_13_13" id="__nav_13_13_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configuration
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_13_13_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_13_13">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Configuration
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/configuration/ai-provider/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Connecting a model provider
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/configuration/outbound-connections/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Outbound connections: proxies, egress policy and private endpoints
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/configuration/platform-integrations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Platform Integrations Configuration Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_13_14" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../operate/deployment/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deployment
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_13_14" id="__nav_13_14_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_13_14_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_13_14">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Deployment
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/deployment/database-migrations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Database Migration Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/deployment/device-agent-deployment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Device Agent Deployment Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/deployment/kubernetes-agent-deployment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deploying the agents into a Kubernetes cluster
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/deployment/production-checklist/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Production Deployment Checklist
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_13_15" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../operate/legal/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Legal
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_13_15" id="__nav_13_15_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_13_15_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_13_15">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Legal
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/legal/data-processing-agreement/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Processing Agreement — template
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_13_16" >
+        
+          
+          <label class="md-nav__link" for="__nav_13_16" id="__nav_13_16_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Monitoring
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_13_16_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_13_16">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Monitoring
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/monitoring/monitoring/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Production Monitoring &amp; Alerting Setup
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/monitoring/setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    System Monitoring &amp; Alerting Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_13_17" >
+        
+          
+          <label class="md-nav__link" for="__nav_13_17" id="__nav_13_17_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Operations
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_13_17_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_13_17">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Operations
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/operations/notification-providers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notification Provider Integration Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_13_18" >
+        
+          
+          <label class="md-nav__link" for="__nav_13_18" id="__nav_13_18_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Security
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_13_18_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_13_18">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Security
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/security/bootstrap-certificates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bootstrap Certificates (retired)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/security/certificates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Certificate Management Operations Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/security/host-crypto-collection/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Host crypto collection: privileges, bounds and data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/security/internal-ca/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Running with an internal CA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/security/secrets-management/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Secrets Management Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/security/service-mesh-mtls/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Service-mesh mTLS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_13_19" >
+        
+          
+          <label class="md-nav__link" for="__nav_13_19" id="__nav_13_19_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_13_19_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_13_19">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Troubleshooting
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/troubleshooting/asset-approval-workflow-issues/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Approval Workflow Issues
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/troubleshooting/common-issues/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14" >
+        
+          
+          <label class="md-nav__link" for="__nav_14" id="__nav_14_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Releases
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_14_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_14">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Releases
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../releases/4.1.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform 4.1.0 — full list of changes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../releases/4.2.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform 4.2.0 — full list of changes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../releases/4.4.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform 4.4.0 — full list of changes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../releases/4.5.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform 4.5.0 — full list of changes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../releases/4.6.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform 4.6.0 — full list of changes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../releases/5.0.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform 5.0.0 — full list of changes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../releases/5.1.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform 5.1.0 — full list of changes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../releases/5.2.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform 5.2.0 — full list of changes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../releases/5.2.1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform 5.2.1 — full list of changes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../releases/5.3.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform 5.3.0 — full list of changes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../releases/5.4.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform 5.4.0 — full list of changes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../releases/6.0.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform 6.0.0 — full list of changes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../releases/6.1.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform 6.1.0 — full list of changes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../releases/7.0.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform 7.0.0 — full list of changes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../releases/7.1.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform 7.1.0 — full list of changes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../releases/before-4.1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Before 4.1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#where-to-find-it" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Where to find it
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#turning-it-on" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Turning it on
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Turning it on">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-settings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The settings
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-is-collected-and-what-never-is" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What is collected, and what never is
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#reading-the-host-crypto-tab" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reading the Host crypto tab
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Reading the Host crypto tab">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-header" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The header
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-sections" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The sections
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sections-the-agent-could-not-fully-read" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sections the agent could not fully read
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#a-value-that-resembles-key-material" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A value that resembles key material
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#keystore-states" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Keystore states
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#keys-and-keystores-across-hosts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Keys and keystores across hosts
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-it-is-judged" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How it is judged
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#items-that-are-removed" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Items that are removed
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#collecting-another-host-over-ssh" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Collecting another host over SSH
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-needs-elevated-access" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What needs elevated access
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#in-cbom-artifacts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        In CBOM artifacts
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#limits-and-known-gaps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Limits and known gaps
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        API
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="host-crypto-inventory">Host crypto inventory<a class="headerlink" href="#host-crypto-inventory" title="Permanent link">&para;</a></h1>
+<p>A network scan sees what a host offers on the wire. It cannot see what lies on
+the host itself: the private key file a web server reads at start-up, a Java
+keystore that still opens with a well-known default password, the SSH keys
+allowed in, an OpenSSL configuration that still permits TLS 1.0, or whether the
+disk is encrypted. <strong>Host crypto inventory</strong> has a device agent describe that
+cryptography from inside the host, on Linux, macOS and Windows, so the
+inventory covers what a network scan can never see.</p>
+<p>It reports <strong>posture, never key material</strong>. A private key is read only far
+enough to learn its algorithm, size and protection; only a hash of its public
+half leaves the host. No private key, password, file content or command output
+is stored or sent.</p>
+<p>Host crypto inventory is part of every edition, Vista Platform Core included.
+It is <strong>off by default</strong>.</p>
+<p><strong>The inventory describes; your policy judges.</strong> What the agent finds is
+recorded as facts, with no severity of its own. Whether a fact is a problem is
+decided by the controls of your baseline policy, <strong>Security Best Practices</strong>,
+and by any other policy you have turned on. See
+<a href="#how-it-is-judged">How it is judged</a>.</p>
+<h2 id="where-to-find-it">Where to find it<a class="headerlink" href="#where-to-find-it" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>You want to</th>
+<th>Go to</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Turn it on for one agent</td>
+<td><strong>Discovery → Sensors &amp; Agents</strong> → click the device agent → <strong>Settings</strong></td>
+</tr>
+<tr>
+<td>Turn it on for every agent</td>
+<td><strong>Discovery → Sensors &amp; Agents</strong> → <strong>Agent defaults</strong></td>
+</tr>
+<tr>
+<td>Collect another host over SSH</td>
+<td><strong>Discovery → Sensors &amp; Scanning → Managed Devices</strong> → the device's row → <strong>Collect host crypto</strong></td>
+</tr>
+<tr>
+<td>See everything found on one host</td>
+<td><strong>Inventory → Assets</strong> → the host → <strong>Host crypto</strong> tab</td>
+</tr>
+<tr>
+<td>See keys and keystores across all hosts</td>
+<td><strong>Inventory → Cryptography → Keys and keystores</strong></td>
+</tr>
+<tr>
+<td>See where a certificate was found on a host</td>
+<td><strong>Inventory → Cryptography → Certificates</strong></td>
+</tr>
+<tr>
+<td>See how the findings are judged</td>
+<td><strong>Risk &amp; Compliance → Posture → Frameworks</strong> → <strong>Security Best Practices</strong></td>
+</tr>
+<tr>
+<td>See the findings</td>
+<td><strong>Risk &amp; Compliance → Findings</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="turning-it-on">Turning it on<a class="headerlink" href="#turning-it-on" title="Permanent link">&para;</a></h2>
+<p>You need the <code>sensors.update</code> permission to change an agent's settings. The
+agent must be a device agent of a version that supports host crypto inventory;
+an agent's Settings tab says when it does not.</p>
+<ol>
+<li>Go to <strong>Discovery → Sensors &amp; Agents</strong> and click a device agent.</li>
+<li>Open its <strong>Settings</strong> tab.</li>
+<li>Turn on <strong>Host crypto inventory enabled</strong>.</li>
+<li>Click <strong>Save</strong>. The agent picks the change up at its next check-in and
+   collects once straight away, then again on its interval.</li>
+</ol>
+<p>To turn it on for every agent at once, use <strong>Agent defaults</strong> on the same
+page. An agent with a setting of its own keeps it.</p>
+<h3 id="the-settings">The settings<a class="headerlink" href="#the-settings" title="Permanent link">&para;</a></h3>
+<p>Every setting is set per agent, with the organization's default in Agent
+defaults.</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Host crypto inventory enabled</strong></td>
+<td>Off</td>
+<td>Turns the scheduled collection of the agent's own host on or off.</td>
+</tr>
+<tr>
+<td><strong>Host crypto inventory interval</strong></td>
+<td>Once a day</td>
+<td>How often the agent describes its host again. At least one hour, at most 30 days.</td>
+</tr>
+<tr>
+<td><strong>Include user home directories</strong></td>
+<td>Off</td>
+<td>Also looks in users' home directories, where personal SSH and GnuPG keys live. It records what each key is and who can read it, never the key. Turning it on asks you to confirm.</td>
+</tr>
+<tr>
+<td><strong>Try well-known default keystore passwords</strong></td>
+<td>Off</td>
+<td>Tries well-known default passwords on the keystores it finds, to report which ones still use one. It records only whether one worked, never the password or which one it was. Turning it on asks you to confirm.</td>
+</tr>
+<tr>
+<td><strong>Additional directories to search</strong></td>
+<td>None</td>
+<td>Directories outside the standard locations (for example an application's own directory) that the agent also searches for key, certificate and keystore files.</td>
+</tr>
+<tr>
+<td><strong>Excluded paths</strong></td>
+<td>None</td>
+<td>Paths the agent does not look in.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Confirmations.</strong> Turning on <strong>Include user home directories</strong> shows: "The
+agent will also look in users' home directories, where personal SSH and GnuPG
+keys live. It records what they are and who can read them, never the keys."
+Turning on <strong>Try well-known default keystore passwords</strong> shows: "The agent will
+try well-known default passwords (such as changeit) on the keystores it finds,
+to report which ones still use one. It records only whether one worked, never
+the password." Click <strong>Yes, turn it on</strong> to confirm.</p>
+<p><strong>Directories to search and excluded paths.</strong></p>
+<ul>
+<li>Write absolute paths, one per line. A search list takes at most 16 paths. An
+  excluded list takes at most 64, up to 1024 characters each.</li>
+<li>A relative path or a <code>..</code> segment is refused, and the form says which line is
+  wrong before you save.</li>
+<li>A filesystem root (<code>/</code>, <code>C:\</code>, a share root) cannot be searched.</li>
+<li>A directory inside a home directory is searched only when <strong>Include user home
+  directories</strong> is on, and the form says so while it is off.</li>
+<li>The search identifies files by their content, so a key saved as <code>backup.txt</code>
+  is found. <strong>It runs only on the directories you name</strong>: without any, the agent
+  reads its standard locations and the files its configuration and running
+  processes point to, and does not walk the disk.</li>
+<li>Nothing under an excluded path is reported, and nothing found there earlier is
+  marked removed. Pseudo-filesystems (<code>/proc</code>, <code>/sys</code>), network mounts and
+  container image stores are never entered, whatever you set.</li>
+</ul>
+<p><strong>When it collects.</strong> There is no button to collect an agent's own host on
+demand. Collection follows the schedule:</p>
+<ul>
+<li>when you turn it on (once the agent has received its settings);</li>
+<li>when the agent starts;</li>
+<li>then every interval. A small random delay is added to each wait, never taken
+  off, and the interval is never shorter than one hour.</li>
+</ul>
+<p>A changed opt-in or path list applies from the agent's next collection. Turning
+the setting off stops the schedule at once; a collection in progress is
+cancelled and nothing from it is sent. Another host is collected from the
+console by queueing a remote collection (see
+<a href="#collecting-another-host-over-ssh">Collecting another host over SSH</a>).</p>
+<p>Changes to these settings are kept in the agent's <strong>Change history</strong> on the
+same Settings tab.</p>
+<h2 id="what-is-collected-and-what-never-is">What is collected, and what never is<a class="headerlink" href="#what-is-collected-and-what-never-is" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>What is recorded</th>
+<th>Where it looks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Certificates</strong></td>
+<td>The certificate itself (public data), where it is, and what uses it. Trust-store members are listed by fingerprint.</td>
+<td><strong>Linux:</strong> the system trust bundles and anchors, certificate and key folders under <code>/etc/ssl</code>, <code>/etc/pki</code> and <code>/etc/letsencrypt</code>, web server, mail, proxy and VPN folders, Java trust stores, NSS databases. <strong>macOS:</strong> <code>/etc/ssl</code>, the Homebrew and MacPorts trust bundles, the keychains. <strong>Windows:</strong> the certificate stores, OpenSSL and Git trust bundles, folders where ACME clients keep certificates.</td>
+</tr>
+<tr>
+<td><strong>Private keys</strong></td>
+<td>Algorithm, size or curve, whether it is passphrase-protected, who can read the file, what holds it (a file, the TPM, the Secure Enclave, an HSM) and whether it is exportable, plus a hash of the public half.</td>
+<td>The same folders; SSH host keys; <strong>Windows</strong> CNG key containers; <strong>macOS</strong> keychain keys.</td>
+</tr>
+<tr>
+<td><strong>Keystores</strong></td>
+<td>Type, how it protects its contents, how many entries it holds, and how it opened (see <a href="#keystore-states">Keystore states</a>). A keytab entry names its principal and encryption type, never the key.</td>
+<td>JKS, JCEKS, PKCS#12, BCFKS, BKS, NSS, GnuPG keyrings, Kerberos keytabs and macOS keychain files, in the standard locations, in JDK installations and in the directories you add.</td>
+</tr>
+<tr>
+<td><strong>SSH</strong></td>
+<td>The host's public keys, the keys allowed in through <code>authorized_keys</code> and for which account, and a summary of each <code>known_hosts</code> file (entries and whether host names are hashed).</td>
+<td><code>/etc/ssh</code> and the system <code>known_hosts</code> (Linux, macOS); OpenSSH for Windows under <code>%ProgramData%\ssh</code>; per-user files only with <strong>Include user home directories</strong> on.</td>
+</tr>
+<tr>
+<td><strong>Configured crypto</strong></td>
+<td>Per product and context: allowed protocols, minimum and maximum version, cipher suites, key exchanges, groups, MACs, signature and host key algorithms, FIPS mode, and the files it names.</td>
+<td>OpenSSL, Java security settings, OpenSSH, nginx, Apache, HAProxy, system crypto policies, GnuTLS, Kerberos and the Windows Schannel settings, among others.</td>
+</tr>
+<tr>
+<td><strong>Libraries</strong></td>
+<td>Name, version and path of crypto libraries (OpenSSL, GnuTLS, NSS, BoringSSL, Bouncy Castle…), and the running processes that load them.</td>
+<td>Standard library locations and running processes.</td>
+</tr>
+<tr>
+<td><strong>Platform protection</strong></td>
+<td>Disk encryption per volume (LUKS, BitLocker, FileVault: encrypted or not, cipher, how the volume key is unlocked), TPM, Secure Enclave, Secure Boot, FIPS mode, PKCS#11 tokens.</td>
+<td>Asked of the operating system, per operating system.</td>
+</tr>
+</tbody>
+</table>
+<p>The agent finds things four ways, and every row says which one found it: known
+locations for the operating system; the files a configuration file names; the
+running system (a process that listens on a port or holds a key file open); and
+the search of directories you named.</p>
+<p><strong>Never collected.</strong></p>
+<ul>
+<li>A private key, in any encoding, or any run of its bytes.</li>
+<li>A passphrase, a keystore password, a pre-shared key or a BitLocker recovery
+  key. Which default password opened a keystore is never recorded.</li>
+<li>The contents of a Kerberos keytab entry.</li>
+<li>A configuration file's text. Each product's configuration is reduced to a
+  short list of named settings (protocols, ciphers, groups, the paths of the
+  certificates and keys it uses). Anything else, a password line included, is
+  dropped on the host.</li>
+<li>File contents or command output.</li>
+</ul>
+<p><strong>A second check on the platform.</strong> Vista Platform does not rely on the agent
+alone. Anything in a report that looks like key material (a PEM block of any
+type, a key header, a long unbroken run of base64) is dropped on arrival, in
+whatever field it came, and the collection records that it did so. See
+<a href="#a-value-that-resembles-key-material">a value that resembles key material</a>.</p>
+<h2 id="reading-the-host-crypto-tab">Reading the Host crypto tab<a class="headerlink" href="#reading-the-host-crypto-tab" title="Permanent link">&para;</a></h2>
+<p>Open the host from <strong>Inventory → Assets</strong>. Once a collection has arrived, the
+asset page shows a <strong>Host crypto</strong> tab beside <strong>Cryptography</strong> (which stays
+about what the host negotiates on the wire). An asset nothing has collected
+from does not show the tab. Reading it needs the <code>assets.read</code> permission.</p>
+<h3 id="the-header">The header<a class="headerlink" href="#the-header" title="Permanent link">&para;</a></h3>
+<p>The top of the tab says when the collection ran, whether it ran locally (the
+agent on this host) or remotely over SSH, which agent ran it, the platform, the
+access it had, and any limit it reached.</p>
+<table>
+<thead>
+<tr>
+<th>Label</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Collected</strong></td>
+<td>When the agent collected. If the host's clock was ahead of the platform's, the time shown is when the platform received it, and <strong>Notes</strong> says so.</td>
+</tr>
+<tr>
+<td><strong>Mode</strong></td>
+<td><strong>Local (the agent on this host)</strong>, <strong>Remote over SSH</strong> or <strong>Standalone run</strong>.</td>
+</tr>
+<tr>
+<td><strong>Access</strong></td>
+<td><strong>Ran as root</strong> or <strong>Ran with administrator rights</strong>, or <strong>Ran without root</strong> (or without SYSTEM or administrator rights): some sections are partial. On macOS, <strong>without Full Disk Access</strong> says keychains and protected folders were not read.</td>
+</tr>
+<tr>
+<td><strong>SSH host key</strong></td>
+<td>Remote collections only: how the target's host key was checked.</td>
+</tr>
+<tr>
+<td><strong>Limits hit</strong></td>
+<td>A bound the collection reached, for example the file or time limit.</td>
+</tr>
+<tr>
+<td><strong>Notes</strong></td>
+<td>What the platform left out because an opt-in was off, and values it withheld (see below).</td>
+</tr>
+<tr>
+<td><strong>Errors</strong></td>
+<td>Steps that failed, with their reason.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Active policy results</strong> under the header counts the results of your active
+policies over everything on this host, for example "2 failing, 5 passing of 9
+test applications". These are counts of <strong>test results, not findings</strong>: a
+control with two tests that both fail on one key is two failing results and one
+finding. "No policy result" does not mean the host passed: nothing has judged it
+yet.</p>
+<h3 id="the-sections">The sections<a class="headerlink" href="#the-sections" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>What it lists</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Certificates</strong></td>
+<td>Certificate files, trust bundles, Windows certificate stores, macOS keychains, Java and NSS stores. <strong>Certificate</strong> opens its details.</td>
+</tr>
+<tr>
+<td><strong>Private keys</strong></td>
+<td>Algorithm and size, whether the key is protected ("Encrypted", "Not encrypted", "Held by the TPM"…), what holds it, and whether it is exportable. <strong>Key</strong> opens its details.</td>
+</tr>
+<tr>
+<td><strong>Keystores</strong></td>
+<td>Type, protection, how it opened, and its entries when expanded.</td>
+</tr>
+<tr>
+<td><strong>SSH (host keys, authorized keys, known hosts)</strong></td>
+<td>The host's public keys, the keys allowed in and for which account, and a <strong>Known hosts files</strong> summary. The host's private keys are under Private keys. Each key is named by its role, algorithm and the start of its fingerprint, for example "SSH host key ssh-ed25519 SHA256:h6Orc5r0", so two keys of one host tell apart; an allowed key reads "Authorized key …".</td>
+</tr>
+<tr>
+<td><strong>Configured crypto</strong></td>
+<td>One row per product and context (an nginx server block, an sshd section, the Windows Schannel settings): protocols, versions, ciphers, groups, MACs. Expand it to see <strong>Files it references</strong>, each marked <strong>Found</strong>, <strong>Missing</strong>, <strong>Unreadable</strong> or <strong>Not followed</strong>.</td>
+</tr>
+<tr>
+<td><strong>Libraries</strong></td>
+<td>Crypto libraries found at a path, with versions. Libraries known only from the package database are on the <strong>Software</strong> tab, and the section says how many.</td>
+</tr>
+<tr>
+<td><strong>Platform protection</strong></td>
+<td>Disk encryption per volume, TPM and Secure Enclave, Secure Boot, FIPS mode, and PKCS#11 tokens. Under the volume list, <strong>Disk encryption</strong> shows the <strong>Policy results</strong> for the host as a whole (see <a href="#how-it-is-judged">BP-027</a>).</td>
+</tr>
+</tbody>
+</table>
+<p>Expand a row to see its details. Each row gives:</p>
+<ul>
+<li><strong>Location</strong>: its path, or its store, and the alias inside a keystore;</li>
+<li><strong>Owner and permissions</strong>, with <strong>World-readable</strong> or <strong>Group-readable</strong>
+  called out under <strong>Who can read it</strong>;</li>
+<li><strong>How it was found</strong>: <strong>Named in a configuration file</strong>, <strong>Held open by a
+  running process</strong>, <strong>In a known location</strong>, <strong>Found by the file sweep</strong>, <strong>In
+  a platform store</strong> or <strong>Beside another item</strong>;</li>
+<li><strong>Used by</strong>: the product, context and configuration file that names it, or the
+  process and port that holds it. An item nothing refers to reads <strong>Nothing is
+  currently using it</strong>, because the agent saw one moment, not the item's whole
+  life;</li>
+<li><strong>First seen</strong> and <strong>Last seen</strong>;</li>
+<li><strong>Policy results</strong>: each control's test, its outcome and its evidence.</li>
+</ul>
+<p><strong>Platform protection states each volume as reported.</strong> A volume reads
+<strong>Encrypted</strong>, <strong>Not encrypted</strong> or <strong>Unknown</strong>. The policy judges the host as a
+whole, not each volume: the <strong>Policy results</strong> block under the volume list holds
+the result of <strong>BP-027 Host data volumes are encrypted at rest</strong>, with the
+unencrypted volumes named in its evidence. A keystore row reads <strong>Readable
+without a password</strong> with a policy badge beside it, the result of <strong>BP-028
+Keystores holding private keys require a password</strong> (and of BP-017); expand the
+row for the result's evidence.</p>
+<h3 id="sections-the-agent-could-not-fully-read">Sections the agent could not fully read<a class="headerlink" href="#sections-the-agent-could-not-fully-read" title="Permanent link">&para;</a></h3>
+<p>A section the host could not answer says so. It is never shown as an empty list,
+because "none" would be a claim about the host that nobody measured.</p>
+<table>
+<thead>
+<tr>
+<th>Label</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Partly read</strong></td>
+<td>What is listed was found, and there may be more the agent could not reach. A limit the collection hit, such as the file or time limit, follows the label.</td>
+</tr>
+<tr>
+<td><strong>Could not be read</strong></td>
+<td>The agent tried and could not read this part of the host. Nothing in it is marked removed because of that.</td>
+</tr>
+<tr>
+<td><strong>Not supported on this host</strong></td>
+<td>The agent does not collect this on this system, or over SSH.</td>
+</tr>
+<tr>
+<td><strong>Not looked at</strong></td>
+<td>The collection left this part out because of its settings, for example home directories while <strong>Include user home directories</strong> is off.</td>
+</tr>
+<tr>
+<td><strong>Not reported</strong></td>
+<td>The agent that ran the collection does not report this section. A newer agent does.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>When files need more access than the agent has.</strong> A section whose files only
+root can read (on macOS, root with Full Disk Access) says so in one sentence
+under its label: "Some files here can be read only by root, and the agent runs
+without root by default, so they were not read." (on macOS: "Some files here can
+be read only by root with Full Disk Access, and the agent runs without either by
+default on macOS, so they were not read."). A <strong>How to collect them</strong> link beside
+it opens <a href="../../operate/security/host-crypto-collection/">Host crypto collection: privileges, bounds and
+data</a>. Where the agent reported
+its own reason for a section, it is shown exactly as the agent sent it under a
+<strong>Details</strong> disclosure, never as the headline.</p>
+<p>See <a href="#what-needs-elevated-access">What needs elevated access</a>.</p>
+<h3 id="a-value-that-resembles-key-material">A value that resembles key material<a class="headerlink" href="#a-value-that-resembles-key-material" title="Permanent link">&para;</a></h3>
+<p>If a detail of an item (an alias, a note) resembles key material, the item is
+kept and the detail reads <em>withheld: resembled key material</em>. If the path that
+identifies the item resembles key material, the item cannot be kept: its section
+reads <strong>Partly read</strong>, and <strong>Notes</strong> says how many items of which kind were left
+out. When values are dropped, <strong>Notes</strong> names the kind and field of each, for
+example "3 values were not stored (configuration: setting name, 3): they looked
+like key material or were not the shape their field requires". You see it in the
+collection summary at the top of the Host crypto tab, under <strong>Notes</strong>. The
+values themselves are never shown.</p>
+<h2 id="keystore-states">Keystore states<a class="headerlink" href="#keystore-states" title="Permanent link">&para;</a></h2>
+<p>Each keystore row says how the agent opened it.</p>
+<table>
+<thead>
+<tr>
+<th>State</th>
+<th>Meaning</th>
+<th>When it appears</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Readable without a password</strong></td>
+<td>The empty password opened the keystore's protection, or nothing in it is protected by a password. A PKCS#12 keystore in this state that holds a private or secret key fails BP-028.</td>
+<td>Always, whatever the options: an empty password is not a guess.</td>
+</tr>
+<tr>
+<td><strong>Opened with a well-known default password</strong></td>
+<td>One of a short list of well-known passwords (<code>changeit</code>, <code>changeme</code>, <code>password</code>) opened the keystore, or part of it. Which one is never recorded.</td>
+<td>Only when <strong>Try well-known default keystore passwords</strong> is on.</td>
+</tr>
+<tr>
+<td><strong>Not opened (password protected)</strong></td>
+<td>The agent could not open it. Names and certificates the format keeps in clear may still be listed.</td>
+<td>A keystore no tried password opened.</td>
+</tr>
+</tbody>
+</table>
+<p>Expanding a keystore that was not opened says what is known of its entries:
+"N entries are named in the clear; the rest could not be listed without the
+password." (a PKCS#12 keeps some entry names in clear), and, for entries an
+earlier collection listed when it could open the keystore, "N entries were listed
+when this keystore was last opened (YYYY-MM-DD); it could not be opened this
+time."</p>
+<p>How the file formats differ:</p>
+<ul>
+<li><strong>PKCS#12.</strong> Readable without a password when the empty password verifies the
+  file's integrity check, or decrypts an encrypted part, or when nothing in it is
+  protected by a password.</li>
+<li><strong>JKS and JCEKS.</strong> The format keeps aliases and certificates in clear, so they
+  are listed whatever the password. The keystore reads without a password only
+  when the empty password produces its integrity digest.</li>
+<li><strong>BCFKS and BKS.</strong> The agent recognises the type; it does not list their
+  entries.</li>
+<li><strong>A keystore the agent could not test.</strong> When the file gives the agent
+  nothing to test a default against (nothing is protected by a password, nothing
+  in it can check one, or the work to try them would be too large), the agent
+  does not report whether a default opens it, and BP-017 reads <strong>not assessed</strong>
+  for it. BP-028 asks a different question (does the empty password open it?) and
+  has its own list of stores it cannot test; see
+  <a href="#how-it-is-judged">How it is judged</a>.</li>
+</ul>
+<p><strong>The verdict follows the file.</strong> When a collection does not try defaults (the
+option has been turned off, or a remote run could not open the file), the earlier
+"Opened with a well-known default password" answer for <strong>the same file</strong> is kept,
+so a finding does not clear or flap because you turned the option off. The row
+says so: "Opened with a well-known default password on <date>; not re-checked
+since the option was turned off". A file
+whose size or modification time has changed, or one removed and later seen again,
+is treated as a different file: the earlier verdict and its entries are dropped
+and the new collection's answer stands. A file replaced by one of the same size
+within the same timestamp cannot be told apart.</p>
+<h2 id="keys-and-keystores-across-hosts">Keys and keystores across hosts<a class="headerlink" href="#keys-and-keystores-across-hosts" title="Permanent link">&para;</a></h2>
+<p><strong>Inventory → Cryptography → Keys and keystores</strong> lists the private keys and
+keystores found on every host, one row per item at its place: host, path or
+store, algorithm and size, protection, what holds it, exposure, policy tests,
+findings and what uses it.</p>
+<table>
+<thead>
+<tr>
+<th>Filter</th>
+<th>Choices</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Search</strong></td>
+<td>A path, store or host name.</td>
+</tr>
+<tr>
+<td><strong>Class</strong></td>
+<td><strong>Keys and keystores</strong>, <strong>Private keys</strong>, <strong>Keystores</strong>.</td>
+</tr>
+<tr>
+<td><strong>Encrypted</strong></td>
+<td><strong>All</strong>, <strong>Encrypted</strong>, <strong>Not encrypted</strong>. Applies to private keys only. A key the agent could not judge matches neither choice.</td>
+</tr>
+<tr>
+<td><strong>Exposure</strong></td>
+<td><strong>All</strong>, <strong>World or group readable</strong>, <strong>World-readable</strong>, <strong>Group-readable</strong>.</td>
+</tr>
+<tr>
+<td><strong>Keystores</strong></td>
+<td><strong>All</strong>, <strong>Opened with a default password</strong>.</td>
+</tr>
+</tbody>
+</table>
+<p>Click a host name to show only that host; click the <strong>Host</strong> chip that appears
+to show every host again. Click a row to open that host's Host crypto tab at the item.</p>
+<p><strong>Inventory → Cryptography → Certificates</strong> shows, for a certificate found on a
+host, the host and path where it was most recently seen and how many other
+places hold it. A certificate found only on a host reads <strong>found on a host</strong>.</p>
+<h2 id="how-it-is-judged">How it is judged<a class="headerlink" href="#how-it-is-judged" title="Permanent link">&para;</a></h2>
+<p>In 7.0 the inventory describes and never scores. There is no risk number for a
+host item. Judgment comes from the controls of your active policies, starting
+with the baseline policy, <strong>Security Best Practices</strong>, which is on for every
+organization. Seven of its controls apply to host crypto, and all seven are <strong>on
+by default</strong>:</p>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it checks</th>
+<th>Severity</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>BP-016</strong> Host private-key access protection</td>
+<td>Private keys on hosts must not be exposed through unsafe file permissions. A key that is not passphrase-protected and readable by every account fails at <strong>Critical</strong>. A protected key readable by every account, or an unprotected key readable by its group, fails at <strong>Medium</strong>. A key only its owner can read passes. The group-readable test does not apply on Windows, where access to a key is set by an access control list rather than group permission bits, so it reads <strong>not applicable</strong> there, with the reason named.</td>
+<td>Critical</td>
+</tr>
+<tr>
+<td><strong>BP-017</strong> Known default password does not open an application keystore</td>
+<td>Application keystores must not open with a configured known default password. A keystore holding a private or secret key fails at <strong>High</strong>; one holding certificates only, or nothing, fails at <strong>Low</strong>; one whose contents could not be classified fails at <strong>Medium</strong>.</td>
+<td>High</td>
+</tr>
+<tr>
+<td><strong>BP-018</strong> Host keys meet approved algorithm and size requirements</td>
+<td>Host private, SSH host, and authorized keys must use approved families and sizes. A key whose algorithm the <a href="../../features/algorithm-reference/">algorithm reference</a> lists as obsolete (DSA, for example) fails at High, and one listed as deprecated fails at Medium; RSA, DSA and finite-field Diffie-Hellman keys under 2048 bits fail; variable-size elliptic-curve keys under 256 bits fail. Ed25519, Ed448, X25519, X448 and the post-quantum families (ML-KEM, ML-DSA, SLH-DSA, FN-DSA or Falcon) have no size test. An algorithm the reference does not know reads <strong>not assessed</strong>, never pass or fail.</td>
+<td>High</td>
+</tr>
+<tr>
+<td><strong>BP-019</strong> Host crypto configurations use approved components</td>
+<td>Host cryptographic configurations must exclude deprecated protocol and algorithm components. A configuration is judged on the protocols, ciphers and other components it names explicitly, against the status the <a href="../../features/algorithm-reference/">algorithm reference</a> holds for each. A configuration that names none, and so runs on the product's own defaults, is <strong>not assessed</strong>: the platform does not guess what a product's defaults are. A component listed as obsolete (SSL 2 or 3, DES, RC4, MD5, for example) fails at <strong>High</strong>; one listed as deprecated (TLS 1.0 and 1.1, 3DES, SHA-1, static key exchange) fails at <strong>Medium</strong>. Finite-field and elliptic-curve keys under the BP-018 floors fail at <strong>High</strong>; the key-size tests apply to key-exchange and signature components only.</td>
+<td>High</td>
+</tr>
+<tr>
+<td><strong>BP-020</strong> Host configuration serves its named certificate</td>
+<td>Current host configuration bindings must serve one of the current leaf certificates named by that configuration. It fails when the certificate a configuration names differs from every certificate the network observations show on that port. It is <strong>not applicable</strong> to products that never serve a certificate on a port (sshd, ssh, Java, GnuTLS, OpenSSL, NSS, Schannel, Kerberos and the system crypto policies).</td>
+<td>Low</td>
+</tr>
+<tr>
+<td><strong>BP-027</strong> Host data volumes are encrypted at rest</td>
+<td>Host volumes that hold an operating system, data or swap must be encrypted at rest; on a Mac that means FileVault. Boot, EFI, recovery and system support volumes, compressed-memory swap, macOS swap (encrypted by macOS itself), simulator images and Kubernetes pod volumes are not judged; a host with a volume whose encryption was not reported, or whose volume list is incomplete, is not assessed. A BitLocker volume whose protection is suspended, or that is being decrypted, reads as encrypted.</td>
+<td>High</td>
+</tr>
+<tr>
+<td><strong>BP-028</strong> Keystores holding private keys require a password</td>
+<td>Application keystores that hold a private or secret key must not be readable without a password. A store the collector could not test with the empty password, and a JKS or JCEKS store whose key entries have their own passwords, are not assessed; a Kerberos keytab and a store holding only certificates or public keys are not applicable; a store a known default password opens is judged by BP-017.</td>
+<td>High</td>
+</tr>
+</tbody>
+</table>
+<p>The severities are the controls' defaults, and you can change them (below).
+When several tests of one control fail for the same item, the finding takes the
+<strong>most severe</strong> of them.</p>
+<p><strong>BP-027 in detail.</strong> The subject is the host: one result and one finding per
+host, however many volumes fail, and the finding names the unencrypted volumes.</p>
+<ul>
+<li>It <strong>fails</strong> when a volume that holds an operating system, data or Linux swap
+  is not encrypted (LUKS, BitLocker, FileVault).</li>
+<li>On a Mac, the system and Data volumes count as encrypted only with FileVault on.
+  FileVault off fails; a volume the Mac reports encrypted without FileVault is
+  <strong>not assessed</strong>.</li>
+<li>It does not judge boot, EFI, recovery or system support volumes,
+  compressed-memory (zram) swap, macOS swap (macOS encrypts it itself), Xcode
+  simulator images or Kubernetes pod volumes.</li>
+<li>It is <strong>not assessed</strong> when no volume was reported, when the volume list is
+  incomplete, or when a volume's state was not reported.</li>
+<li>A BitLocker volume whose protection is suspended, or that is being decrypted,
+  reads as encrypted.</li>
+<li><strong>Removable drives and mounted images are judged like any data volume</strong>: the
+  agent cannot tell them apart from fixed ones. Add an exception (below) for a
+  host, Scope or tenant where that is expected.</li>
+</ul>
+<p><strong>BP-028 in detail.</strong> It fails in exactly one case: a PKCS#12 keystore that
+opens without a password and holds a private or secret key.</p>
+<ul>
+<li>It <strong>passes</strong> only when the agent tried the empty password on a PKCS#12, JKS or
+  JCEKS keystore and was refused.</li>
+<li>It is <strong>not assessed</strong> for stores the agent cannot test with the empty password
+  (NSS databases, macOS keychains, BKS, UBER and BCFKS keystores, files read
+  remotely that were not opened, files over the size limit), and for a JKS or
+  JCEKS keystore that opens with the empty store password but holds keys with
+  their own passwords.</li>
+<li>It is <strong>not applicable</strong> to a Kerberos keytab (protected by file permissions),
+  to a store holding only certificates or public keys, and to a store a
+  well-known default password opens (BP-017 judges that one).</li>
+</ul>
+<p><strong>Outcomes and "not assessed".</strong> Each result reads <strong>Pass</strong>, <strong>Failure</strong>, <strong>Not
+applicable</strong> or <strong>Not assessed</strong>, with whether it is current. A result is <strong>not
+assessed</strong> when the facts it needs were not collected, never passed by default.
+Some examples:</p>
+<ul>
+<li><strong>BP-016</strong>: the key's protection, or who can read it, was not reported. A known
+  failure still fails when the other fact is unknown.</li>
+<li><strong>BP-017</strong>: <strong>Try well-known default keystore passwords</strong> is off, the
+  collection could not try the defaults, or the keystore did not open. A Java
+  runtime's own <code>cacerts</code> trust store, holding certificates only, is not
+  applicable, wherever the operating system keeps it (on Linux including
+  <code>/etc/ssl/certs/java/cacerts</code>, and the macOS and Windows locations).</li>
+<li><strong>BP-018</strong>: the key's family or size could not be determined, or the
+  algorithm reference does not know its algorithm.</li>
+<li><strong>BP-019</strong>: the configuration names no explicit components, or a file it
+  includes could not be read. A configuration that sets no protocols or ciphers
+  runs on the product's defaults, which depend on the product's version and the
+  system's crypto policy and which the platform does not infer, so every test
+  reads <strong>not assessed</strong> even though the file was read (the reason is
+  <code>configuration_components_unavailable</code>). In practice an nginx context with
+  explicit <code>ssl_protocols</code> is judged, while sshd, SSH client, Java and GnuTLS
+  configurations that rely on defaults read not assessed. Settings the platform cannot expand, such as the keyword <code>HIGH</code> in a cipher
+  string, are not treated as a weak cipher.</li>
+<li><strong>BP-020</strong> compares a configuration with what the network has been seen
+  serving on the same port, so it is not assessed whenever the platform cannot
+  tie the configuration to a recent observation, for example when no
+  observation exists, an observation is stale, the host name (SNI) a binding
+  serves is unknown, or the configuration's binding cannot be attributed.
+  Expect it to read <strong>not assessed</strong> on many hosts. A web-server configuration
+  without a port the platform can resolve is also not assessed; a product that
+  never serves a certificate is not applicable.</li>
+<li><strong>BP-027</strong>: no volume was reported, the volume list was cut short, or a
+  volume's encryption state was not reported.</li>
+<li><strong>BP-028</strong>: the agent could not test the keystore with the empty password, or
+  a JKS or JCEKS keystore holds keys with passwords of their own.</li>
+</ul>
+<p><strong>The reasons a result gives.</strong> A result that is not assessed or not applicable
+shows its reason as "Coverage: …" under the result. For BP-027 and BP-028:</p>
+<table>
+<thead>
+<tr>
+<th>Coverage reads</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>volume list incomplete</strong></td>
+<td>The collection cut the list of volumes short, so an unencrypted volume might have been missed.</td>
+</tr>
+<tr>
+<td><strong>no data volume reported</strong></td>
+<td>The agent reported no volume that holds an operating system, data or swap. Every running host has one, so the collection missed it.</td>
+</tr>
+<tr>
+<td><strong>volume encryption unknown</strong></td>
+<td>A volume's encryption state was not reported, for example a Mac volume encrypted without FileVault.</td>
+</tr>
+<tr>
+<td><strong>password not tested</strong></td>
+<td>The agent never tried the empty password on this keystore (its type cannot be tested, it was read remotely and not opened, or it was too large).</td>
+</tr>
+<tr>
+<td><strong>key password not tested</strong></td>
+<td>A JKS or JCEKS keystore opened with the empty store password, but its keys have passwords of their own that nothing tests.</td>
+</tr>
+<tr>
+<td><strong>protected by file permissions</strong></td>
+<td>A Kerberos keytab: file permissions protect it, not a password.</td>
+</tr>
+<tr>
+<td><strong>judged by default password control</strong></td>
+<td>A well-known default password opens the store; BP-017 judges it.</td>
+</tr>
+<tr>
+<td><strong>keystore holds no key</strong></td>
+<td>The store holds only certificates or public keys.</td>
+</tr>
+<tr>
+<td><strong>keystore contents unclassified</strong></td>
+<td>The store opened without a password, but what it holds could not be classified.</td>
+</tr>
+</tbody>
+</table>
+<p>A result the platform could not evaluate at all reads <strong>Not assessed: could not
+be evaluated</strong>; it is not counted as excluded.</p>
+<p><strong>Where the results show.</strong> On the Host crypto tab (the summary under the
+header, a badge on each row, and <strong>Policy results</strong> when you expand a row; for
+BP-027, the <strong>Policy results</strong> under <strong>Disk encryption</strong> in <strong>Platform
+protection</strong>, and for BP-028 the badge beside <strong>Readable without a password</strong> on
+the keystore row), in
+the <strong>Policy tests</strong> column of the Keys and keystores lens, and as findings in
+<strong>Risk &amp; Compliance → Findings</strong>. Each finding names the control that raised it,
+and each row's finding badge links to it. A finding stays open until a later
+collection that can see the item reports it fixed. When the item is retired, its
+finding <strong>closes</strong> by itself with the reason "Subject left the policy's scope",
+and is raised again if the item returns.</p>
+<p><strong>Changing a control or adding an exception.</strong> You need the <code>compliance.update</code>
+permission to change a control or add an exception. Turning a whole policy on or
+off needs <code>compliance.manage</code>.</p>
+<ol>
+<li>Go to <strong>Risk &amp; Compliance → Posture → Frameworks</strong> and open <strong>Security Best
+   Practices</strong>.</li>
+<li>Click <strong>Policy state</strong>. Under <strong>Controls and tests</strong>, each control shows
+   whether it is on and its severity.</li>
+<li>To change a control, click <strong>Turn off control</strong> or <strong>Turn on control</strong>, or
+   choose a <strong>Severity</strong> (or <strong>Use default</strong>) and click <strong>Save severity</strong>.
+   <strong>Revert severity</strong> restores the default. A rationale is recorded with the
+   change.</li>
+<li>To add an exception, open the control's <strong>Exceptions</strong> and choose a target
+   (<strong>Tenant</strong>, <strong>Scope</strong> or <strong>Asset</strong>), give a reason, optionally an end date,
+   and click <strong>Start exception</strong>. From a result on the Host crypto tab, <strong>Start
+   asset exception</strong> adds one for that asset.</li>
+</ol>
+<p>An excepted fact is still shown; it is not flagged. See
+<a href="../../features/compliance-frameworks/">Compliance frameworks</a> and
+<a href="../../features/findings/">Findings</a> for how policies, exceptions and findings
+work.</p>
+<p><strong>New findings on the first collections.</strong> BP-027 and BP-028 are on by default,
+so a host without disk encryption raises a <strong>High</strong> finding as soon as it is
+collected. Turn the control off, or add an exception for the hosts where it is
+expected, as above.</p>
+<h2 id="items-that-are-removed">Items that are removed<a class="headerlink" href="#items-that-are-removed" title="Permanent link">&para;</a></h2>
+<p>An item is <strong>removed</strong> when a collection that could see it no longer finds it.
+<strong>Show removed</strong> in a section lists them with the date. Removed items keep their
+history and are marked <strong>Removed</strong>. The rules:</p>
+<ul>
+<li>A collection that read a section successfully and no longer lists an item marks
+  it removed.</li>
+<li>A collection that listed and identified every file in an item's directory, and
+  no longer finds the file, marks it removed. This works even when the agent runs
+  without root and reads some sections only in part, as long as it read that
+  directory in full.</li>
+<li>A section that was not read, or only partly read, marks nothing removed. A
+  collection that skipped home directories or an excluded path never retires what
+  is in them.</li>
+<li>When you remove a directory from <strong>Additional directories to search</strong>, the next
+  collection marks removed what only that search found, and its findings are
+  resolved. An item also found another way (in a standard location, named in a
+  configuration, held by a process) stays.</li>
+<li>An item no rule could remove reads <strong>Not seen in the last N collections</strong>, and
+  its details say why it is still listed: the directory it was in could not be
+  fully read, so the platform cannot tell it is gone.</li>
+<li>One agent's absence does not retire what another agent or another mode found.
+  When two agents (or a local and a remote collection) report on one asset, each
+  retires only the items it last reported itself.</li>
+<li>A collection older than one already recorded changes nothing and is not shown.</li>
+</ul>
+<h2 id="collecting-another-host-over-ssh">Collecting another host over SSH<a class="headerlink" href="#collecting-another-host-over-ssh" title="Permanent link">&para;</a></h2>
+<p>A host crypto collection can also be run against a device the platform holds SSH
+credentials for, from a device agent that can reach it. You need the
+<code>discovery.manage</code> permission.</p>
+<ol>
+<li>Go to <strong>Discovery → Sensors &amp; Scanning → Managed Devices</strong> and find the device.</li>
+<li>Click <strong>Collect host crypto</strong> on its row.</li>
+<li>Under <strong>Run from</strong>, choose the agent that will connect. The dialog shows the
+   host crypto settings the collection will use (that agent's opt-ins,
+   additional directories and excluded paths); change them on the agent's
+   Settings tab. Enter an <strong>SSH port</strong> if the device's SSH service is not on its
+   usual port.</li>
+<li>Click <strong>Queue collection</strong>. The job appears in <strong>Discovery → Discovery Jobs</strong>.
+   When it finishes, the results appear on the asset's <strong>Host crypto</strong> tab with
+   the mode <strong>Remote over SSH</strong>.</li>
+</ol>
+<p>The device needs a stored <strong>username and password</strong>, and a hostname or IP
+address. Add them with <strong>Edit management settings</strong> (needs
+<code>discovery.update</code>). SSH key sign-in is not supported yet, and queueing says so.
+<strong>Run from</strong> lists only agents that support host crypto inventory; the others
+are listed as <strong>Unavailable</strong> with the reason (for example "has not checked in
+since the platform was upgraded", or "does not support host crypto inventory;
+update the agent"). A queued collection runs even when the agent's own scheduled
+collection is off.</p>
+<p><strong>What it reads.</strong> A remote collection reads less than an agent on the host
+itself:</p>
+<ul>
+<li>It targets Linux and macOS hosts. The agent can also reach a Windows host
+  through its OpenSSH server and PowerShell, but that has not been exercised yet
+  and Windows keystores are not listed remotely. For a Windows host, install an
+  agent on it.</li>
+<li>Known locations and the configuration files they name are read in full.</li>
+<li>The running-system pass (which process holds which file) needs root on the
+  target, and otherwise reads <strong>Could not be read</strong>.</li>
+<li>The directory search is reduced to file names and sizes, within a time budget,
+  and only in directories named under <strong>Additional directories to search</strong>.</li>
+<li>No private key byte crosses the connection. A key is described from its
+  metadata and header, and from its public half where a tool on the target
+  derives it; otherwise its type reads as unknown.</li>
+<li>A keystore is listed with the tools on the target (<code>openssl</code> for PKCS#12,
+  <code>keytool</code> for JKS and JCEKS) that print no key. Where a PKCS#12 keystore needs a
+  password no one tried, its entries are not read.</li>
+<li>Options on <code>authorized_keys</code> lines do not cross, so whether a key is restricted
+  is not known remotely.</li>
+</ul>
+<p><strong>SSH host key.</strong> The connection checks the device's SSH host key before any
+credential is sent. The tab's header says how: <strong>Host key pinned</strong> (it matched
+the key pinned on the device), <strong>Host key matched known hosts</strong>, <strong>Host key
+trusted on first use and pinned for next time</strong> (nothing was pinned, so the
+platform pins the key it saw and the next run is checked) or <strong>Host key not
+verified</strong>. Until a key is pinned, the first collection sends the credential to
+whichever host answered.</p>
+<h2 id="what-needs-elevated-access">What needs elevated access<a class="headerlink" href="#what-needs-elevated-access" title="Permanent link">&para;</a></h2>
+<p>A collection run without full access still reports what it could read, and the
+tab says which sections are partial.</p>
+<table>
+<thead>
+<tr>
+<th>Operating system</th>
+<th>For a complete report</th>
+<th>Without it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Linux</strong></td>
+<td>root</td>
+<td>Other users' processes and key files only root may read (for example <code>/etc/ssl/private</code>, SSH host keys) are partial: the files are listed with their owner and mode, not described.</td>
+</tr>
+<tr>
+<td><strong>macOS</strong></td>
+<td>root, and <strong>Full Disk Access</strong> for the agent (System Settings → Privacy &amp; Security → Full Disk Access)</td>
+<td>Keychains and protected folders are partial.</td>
+</tr>
+<tr>
+<td><strong>Windows</strong></td>
+<td>An elevated administrator, or SYSTEM</td>
+<td>The machine's CNG keys and other users' processes are partial.</td>
+</tr>
+</tbody>
+</table>
+<p>The installed agent on <strong>Windows</strong> runs as SYSTEM and sees everything. On
+<strong>Linux</strong> and <strong>macOS</strong> the installed agent runs as its own unprivileged account,
+not as root, so its scheduled collection reports root-only material as partial.
+Granting more access is covered in
+<a href="../../operate/security/host-crypto-collection/">Host crypto collection: privileges, bounds and data</a>.</p>
+<h2 id="in-cbom-artifacts">In CBOM artifacts<a class="headerlink" href="#in-cbom-artifacts" title="Permanent link">&para;</a></h2>
+<p>A CBOM artifact lists what the host collection found, as posture only: the
+certificates in use on a host, and the private keys and SSH keys with their
+algorithm, size and protection mechanism. File owners and permissions are not in
+the artifact. See
+<a href="../../cbom/cbom-artifacts/#certificates-and-keys-found-on-hosts">Certificates and keys found on hosts</a>.</p>
+<h2 id="limits-and-known-gaps">Limits and known gaps<a class="headerlink" href="#limits-and-known-gaps" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>No collect now for the agent's own host.</strong> Collection follows the schedule.</li>
+<li><strong>Configuration files are read from the standard system locations and from
+  paths a running process names.</strong> A configuration file that merely sits in a
+  directory you added is not parsed: the search identifies keys, certificates
+  and keystores.</li>
+<li><strong>The installed agent on Linux and macOS is unprivileged.</strong> Root-only material
+  is listed but not described.</li>
+<li><strong>Java keystores.</strong> JKS and JCEKS list their aliases and certificates without a
+  password. BCFKS and BKS are recognised and not listed.</li>
+<li><strong>No container image layers.</strong> An agent running in a Kubernetes pod sees its
+  container's filesystem, not the node's, so a local collection there describes
+  the container. To describe a node, collect it remotely over SSH.</li>
+<li><strong>Remote collection has less detail</strong> than a local agent (above), and stores a
+  username and password only.</li>
+<li><strong>Bounds.</strong> One collection visits at most 200,000 files, opens no file over 10
+  MiB, keeps at most 2,000 items per section and stops after 15 minutes. A
+  section cut short says so under <strong>Limits hit</strong>.</li>
+<li><strong>Plan allowance.</strong> Items found on a host belong to that host and never count
+  against your plan's asset allowance.</li>
+</ul>
+<h2 id="troubleshooting">Troubleshooting<a class="headerlink" href="#troubleshooting" title="Permanent link">&para;</a></h2>
+<p><strong>A section reads Partly read or Could not be read.</strong> Open the section: it names
+a limit it hit, or the agent's own reason under <strong>Details</strong>. A line under the
+label that says files can be read only by root means the agent ran without it;
+<strong>How to collect them</strong> explains how to run the agent with the access. Most often the agent ran without root (Linux, macOS), without
+Full Disk Access (macOS) or without administrator rights (Windows). See <a href="#what-needs-elevated-access">What
+needs elevated access</a>. <strong>Not looked at</strong> means a
+setting left it out (for example home directories).</p>
+<p><strong>Nothing appears.</strong></p>
+<ol>
+<li>Check <strong>Host crypto inventory enabled</strong> is on for the agent, on its Settings
+   tab or in Agent defaults.</li>
+<li>Check the agent's Settings tab for a note that it does not support host crypto
+   inventory or has not checked in since the platform was upgraded.</li>
+<li>Wait for the agent's next check-in. The first collection runs after the
+   agent receives its settings.</li>
+<li>The asset page shows the <strong>Host crypto</strong> tab only once a collection has
+   arrived for that asset.</li>
+<li>On the Keys and keystores lens, nothing there means nothing has been
+   collected, not that the hosts hold no keys.</li>
+</ol>
+<p><strong>A remote collection fails with "no SSH credential".</strong> The device has no stored
+username and password. Add them under <strong>Edit management settings</strong>.</p>
+<p><strong>An item will not go away.</strong> It is listed until a collection that could see it
+reports it gone. Open the row: <strong>Not seen in the last N collections</strong> explains
+why it is still listed. The usual cause is a directory the agent cannot read in
+full; run the agent with the access in the table above, or exclude the path.</p>
+<p><strong>A keystore shows "Opened with a well-known default password on <date>; not
+re-checked since the option was turned off".</strong> The verdict is kept for the same
+file until the file changes. A keystore that could not be opened since then lists
+the entries an earlier collection saw, with the date.</p>
+<p><strong>A host shows a High finding for disk encryption, or a keystore a High finding
+for no password.</strong> BP-027 and BP-028 are on by default. Open the finding to see
+the volumes or the keystore. To accept it, add an exception for the host, Scope
+or tenant, or turn the control off (see <a href="#how-it-is-judged">How it is judged</a>).
+A removable drive or a mounted image counts as a data volume.</p>
+<p><strong>A finding or result reads "not assessed".</strong> The fact it needs was not
+collected. The result names what is missing; see <a href="#how-it-is-judged">How it is
+judged</a>.</p>
+<h2 id="api">API<a class="headerlink" href="#api" title="Permanent link">&para;</a></h2>
+<p>For automation, the inventory service serves the Host crypto tab and the Keys and
+keystores lens, and the device interrogation service takes the agents' reports
+and queued collections. The operations are in <code>inventory-service.openapi.yaml</code>
+and <code>device-interrogation-service.openapi.yaml</code> under the tag <code>host-crypto</code>.
+Reading needs <code>assets.read</code>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      &copy; 2026 Lakeshore Labs LLC. Vista Security is a brand of Lakeshore Labs LLC.
+    </div>
+  
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+    <a href="https://vistasecurity.io" target="_blank" rel="noopener" title="vistasecurity.io" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M351.9 280H161c2.9 64.5 17.2 123.9 37.5 167.4 11.4 24.5 23.7 41.8 35.1 52.4 11.2 10.5 18.9 12.2 22.9 12.2s11.7-1.7 22.9-12.2c11.4-10.6 23.7-28 35.1-52.4 20.3-43.5 34.6-102.9 37.5-167.4zm-191-48h190.9c-2.8-64.5-17.1-123.9-37.4-167.4-11.4-24.4-23.7-41.8-35.1-52.4C268.1 1.7 260.4 0 256.4 0s-11.7 1.7-22.9 12.2c-11.4 10.6-23.7 28-35.1 52.4-20.3 43.5-34.6 102.9-37.5 167.4m-48 0c3.5-85.6 25.6-165.1 57.9-217.3C78.7 47.3 10.9 131.2 1.5 232zM1.5 280c9.4 100.8 77.2 184.7 169.3 217.3-32.3-52.2-54.4-131.7-57.9-217.3zm398.4 0c-3.5 85.6-25.6 165.1-57.9 217.3 92.1-32.7 159.9-116.5 169.3-217.3zm111.4-48C501.9 131.2 434.1 47.3 342 14.7c32.3 52.2 54.4 131.7 57.9 217.3z"/></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="https://github.com/VistaSecurity/VistaPlatform-Distribution" target="_blank" rel="noopener" title="Vista Platform Core on GitHub" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.top", "navigation.indexes", "search.suggest", "content.code.copy"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

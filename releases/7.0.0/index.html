@@ -1,0 +1,6120 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Product documentation for operating Vista.">
+      
+      
+      
+        <link rel="canonical" href="https://docs.vistasecurity.io/releases/7.0.0/">
+      
+      
+        <link rel="prev" href="../6.1.0/">
+      
+      
+        <link rel="next" href="../7.1.0/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/vista-mark.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Vista Platform 7.0.0 — full list of changes - Vista Documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/vista.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#vista-platform-700-full-list-of-changes" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Vista Documentation" class="md-header__button md-logo" aria-label="Vista Documentation" data-md-component="logo">
+      
+  <img src="../../assets/images/vista-mark.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Vista Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Vista Platform 7.0.0 — full list of changes
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Vista Documentation" class="md-nav__button md-logo" aria-label="Vista Documentation" data-md-component="logo">
+      
+  <img src="../../assets/images/vista-mark.svg" alt="logo">
+
+    </a>
+    Vista Documentation
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Customer Documentation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Concepts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../editions-and-allowances/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Editions and allowances
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../editions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Editions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../platform-overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../quick-start/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quick Start
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../security-posture/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How Vista Platform is Built and Shipped
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cbom
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Cbom
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../cbom/cbom-artifacts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CBOM Artifacts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../cbom/xbom/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bills of Materials — the four kinds
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" >
+        
+          
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Concepts
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Concepts
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../concepts/vocabulary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vocabulary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10" >
+        
+          
+          <label class="md-nav__link" for="__nav_10" id="__nav_10_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Features
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_10">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Features
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/SENSOR_REGISTRATION/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sensor &amp; Agent Registration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/active-scanning/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Automatic Active Scanning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/adding-assets-manually/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Adding Assets Manually
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/agent-and-sensor-settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Agent and sensor settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/ai-assistant/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI assistant
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/algorithm-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Algorithm Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/api-tokens-and-mcp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI Assistant Integration (MCP)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/asset-approval/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Approval Workflow
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/asset-classes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Classes and Identification Rules
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/asset-lifecycle-management/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Lifecycle Management
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/assets-and-crypto-configurations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Infrastructure Assets and Crypto Configurations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/aws-cloud-discovery/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AWS Cloud Resource Discovery
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/azure-cloud-discovery/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Azure Cloud Resource Discovery
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/baseline-policy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The baseline security policy (Security Best Practices)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/certificate-chain-management/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Certificate Chains
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/certificate-monitoring/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Certificate Monitoring
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/certificate-trust/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Certificate Trust
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/code-cryptography/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Code cryptography
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/compliance-frameworks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Compliance Framework Management
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/crypto-risks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cryptographic controls
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/cryptographic-keys/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cryptographic Keys
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/dashboard/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dashboards
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/device-interrogation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Device Interrogation Feature
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/discovery/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Discovery Feature
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/findings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Findings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/fortinet-device-interrogation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fortinet Device Interrogation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/framework-transparency/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Viewing Frameworks, Controls &amp; Measurements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/gcp-cloud-discovery/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    GCP Cloud Resource Discovery
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/getting-started/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started checklist
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/global-search/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Global search (⌘K)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/home-and-navigation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home and getting around the console
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/host-inventory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Host Inventory
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/identity-evidence/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset identity and discovery evidence
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/inventory-and-lenses/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inventory and Lenses
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/map/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The Map
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/member-invitations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inviting Members
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/operational-context/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Operational Context
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/page-local-exports/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Page-local Export
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/pcap-ingestion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PCAP File Ingestion
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/policy-exceptions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Policy exceptions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/query/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Query
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/relationships/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Relationships
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/remediation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Remediation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/roles-and-permissions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Roles and Permissions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/sbom/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    File Upload (SBOM)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/scopes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Scopes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/service-cryptography/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Service cryptography
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/spreadsheet-import/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Spreadsheet Import
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/third-party-and-external-connections/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Third-Party Systems and External Connections
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11" >
+        
+          
+          <label class="md-nav__link" for="__nav_11" id="__nav_11_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Guides
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_11_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_11">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Guides
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/audit-logging/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Audit Logging User Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/device-auto-discovery-troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Device Auto-Discovery Troubleshooting Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/device-interrogation-user-guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Device Interrogation User Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/host-classification/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Classification from host inventory
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/tenant-admin-guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tenant Administrator Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/tenant-user-guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tenant User Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_12" >
+        
+          
+          <label class="md-nav__link" for="__nav_12" id="__nav_12_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inventory
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_12_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_12">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Inventory
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inventory/business-units/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Business Units
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inventory/cabling/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cabling
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inventory/changes-and-journal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Changes, journal and tags
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inventory/circuits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Circuits
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inventory/config-contexts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Config contexts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inventory/contacts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contacts and images
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inventory/custom-fields/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Custom fields
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inventory/device-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Device types
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inventory/host-crypto/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Host crypto inventory
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inventory/import-export/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Import and export (CSV)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inventory/interfaces/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Interfaces
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inventory/kubernetes-clusters/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kubernetes clusters
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inventory/networks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Networks, VLANs and IP addresses (IPAM)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inventory/power/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Power
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inventory/racks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Racks and placement
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inventory/saved-filters-and-export-templates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Saved filters and export templates
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inventory/sites/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sites and locations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inventory/spares-and-rma/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Spares and RMA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inventory/virtualization/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Virtualization
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inventory/vpn/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    VPN tunnels
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inventory/wireless/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wireless LANs and links
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_13" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../operate/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Operate
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_13" id="__nav_13_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_13_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_13">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Operate
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/catalogs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Platform catalogues and their feeds
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/compliance-refresh/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Compliance refresh
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/container-runtime-images/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Container runtime images (source of truth)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/data-retention/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data retention
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/installing-a-licence/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Installing and renewing a licence
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/maintenance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Maintenance in the Admin Console: Back Up, See What's New, Update
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/platform-admin-guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Platform Administrator Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/releases/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Releases &amp; Versioning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/starting-your-trial/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Starting your trial
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/startup-shutdown/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Service Startup and Shutdown Procedures
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/what-is-reported/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What is reported to Vista Security
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_13_13" >
+        
+          
+          <label class="md-nav__link" for="__nav_13_13" id="__nav_13_13_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configuration
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_13_13_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_13_13">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Configuration
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/configuration/ai-provider/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Connecting a model provider
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/configuration/outbound-connections/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Outbound connections: proxies, egress policy and private endpoints
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/configuration/platform-integrations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Platform Integrations Configuration Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_13_14" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../operate/deployment/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deployment
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_13_14" id="__nav_13_14_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_13_14_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_13_14">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Deployment
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/deployment/database-migrations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Database Migration Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/deployment/device-agent-deployment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Device Agent Deployment Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/deployment/kubernetes-agent-deployment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deploying the agents into a Kubernetes cluster
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/deployment/production-checklist/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Production Deployment Checklist
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_13_15" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../operate/legal/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Legal
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_13_15" id="__nav_13_15_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_13_15_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_13_15">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Legal
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/legal/data-processing-agreement/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Processing Agreement — template
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_13_16" >
+        
+          
+          <label class="md-nav__link" for="__nav_13_16" id="__nav_13_16_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Monitoring
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_13_16_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_13_16">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Monitoring
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/monitoring/monitoring/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Production Monitoring &amp; Alerting Setup
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/monitoring/setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    System Monitoring &amp; Alerting Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_13_17" >
+        
+          
+          <label class="md-nav__link" for="__nav_13_17" id="__nav_13_17_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Operations
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_13_17_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_13_17">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Operations
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/operations/notification-providers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notification Provider Integration Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_13_18" >
+        
+          
+          <label class="md-nav__link" for="__nav_13_18" id="__nav_13_18_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Security
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_13_18_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_13_18">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Security
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/security/bootstrap-certificates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bootstrap Certificates (retired)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/security/certificates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Certificate Management Operations Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/security/host-crypto-collection/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Host crypto collection: privileges, bounds and data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/security/internal-ca/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Running with an internal CA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/security/secrets-management/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Secrets Management Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/security/service-mesh-mtls/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Service-mesh mTLS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_13_19" >
+        
+          
+          <label class="md-nav__link" for="__nav_13_19" id="__nav_13_19_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_13_19_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_13_19">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Troubleshooting
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/troubleshooting/asset-approval-workflow-issues/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Approval Workflow Issues
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operate/troubleshooting/common-issues/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_14" id="__nav_14_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Releases
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_14_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_14">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Releases
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../4.1.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform 4.1.0 — full list of changes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../4.2.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform 4.2.0 — full list of changes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../4.4.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform 4.4.0 — full list of changes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../4.5.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform 4.5.0 — full list of changes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../4.6.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform 4.6.0 — full list of changes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../5.0.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform 5.0.0 — full list of changes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../5.1.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform 5.1.0 — full list of changes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../5.2.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform 5.2.0 — full list of changes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../5.2.1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform 5.2.1 — full list of changes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../5.3.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform 5.3.0 — full list of changes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../5.4.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform 5.4.0 — full list of changes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../6.0.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform 6.0.0 — full list of changes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../6.1.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform 6.1.0 — full list of changes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform 7.0.0 — full list of changes
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform 7.0.0 — full list of changes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#700-is-a-fresh-install" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.0.0 is a fresh install
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-changed-for-users" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What changed for users
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="What changed for users">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-inventory-describes-your-policies-judge" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The inventory describes; your policies judge
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#alerts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Alerts
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#scopes-clusters-and-tags" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Scopes, clusters and tags
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#drift" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Drift
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#host-crypto-inventory" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Host crypto inventory
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#code-and-service-cryptography" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Code and service cryptography
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#recorded-and-not-judged-in-700" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Recorded and not judged in 7.0.0
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#also-new-since-61" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Also new since 6.1
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-console-a-slim-rail-and-a-home-page" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The console: a slim rail and a Home page
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#breaking-api-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Breaking API changes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Breaking API changes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#removed-routes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Removed routes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#removed-fields-and-parameters" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Removed fields and parameters
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#changed-values" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Changed values
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#new-routes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        New routes
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../7.1.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vista Platform 7.1.0 — full list of changes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../before-4.1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Before 4.1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#700-is-a-fresh-install" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.0.0 is a fresh install
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-changed-for-users" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What changed for users
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="What changed for users">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-inventory-describes-your-policies-judge" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The inventory describes; your policies judge
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#alerts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Alerts
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#scopes-clusters-and-tags" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Scopes, clusters and tags
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#drift" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Drift
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#host-crypto-inventory" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Host crypto inventory
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#code-and-service-cryptography" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Code and service cryptography
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#recorded-and-not-judged-in-700" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Recorded and not judged in 7.0.0
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#also-new-since-61" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Also new since 6.1
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-console-a-slim-rail-and-a-home-page" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The console: a slim rail and a Home page
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#breaking-api-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Breaking API changes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Breaking API changes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#removed-routes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Removed routes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#removed-fields-and-parameters" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Removed fields and parameters
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#changed-values" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Changed values
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#new-routes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        New routes
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="vista-platform-700-full-list-of-changes">Vista Platform 7.0.0 — full list of changes<a class="headerlink" href="#vista-platform-700-full-list-of-changes" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p>Covers 7.0.0 through its release candidates. The release summary is in the
+CHANGELOG published with the release. This page is the complete record
+behind it.</p>
+</blockquote>
+<h2 id="700-is-a-fresh-install">7.0.0 is a fresh install<a class="headerlink" href="#700-is-a-fresh-install" title="Permanent link">&para;</a></h2>
+<p><strong>There is no in-place upgrade from 6.x.</strong> 7.0.0 changes how the platform
+judges your inventory, and the database that held the old judgments (risk
+scores, strength ratings, framework percentages) is not carried forward. As
+with 5.0.0, you install 7.0.0 on a new database.</p>
+<p>You cannot upgrade a 6.x database by accident. The schema migration (the
+chart's <code>schema-migration</code> Job, or the compose file's <code>db-migrate</code> service)
+refuses any database written by a release before 7.0.0 before it changes
+anything, with an error that names the version it found and the 7.0.0 floor.
+On the Helm chart the pods of the release you are on keep serving.</p>
+<p><strong>What to do instead:</strong></p>
+<ol>
+<li><strong>Keep a copy of what you need from 6.x.</strong> Download the CBOM artifacts you
+   attest to (<strong>Risk &amp; Compliance → Bills of Materials</strong>), export the inventory
+   lists and findings you want to keep (each list's <strong>Export</strong> button), and
+   take a database backup for reference (<strong>Maintenance → Backups → Create
+   backup</strong> in the admin console, or <code>pg_dump</code>). Nothing in 7.0.0 reads that
+   backup; it is your record.</li>
+<li><strong>Install 7.0.0 on a new database.</strong> Install the chart as a new release, or
+   remove the 6.x release and its database volume first. Follow the
+   <a href="../../operate/deployment/">deployment guide</a>.</li>
+<li><strong>Apply your licence again.</strong> A paid licence file applies to the new install
+   as before. A trial does not carry over: it is bound to the database it was
+   started on.</li>
+<li><strong>Enrol your sensors and device agents again</strong> against the new install,
+   with the agents release that 7.0.0's compatibility record names: <strong>Discovery
+   → Sensors &amp; Agents → Register sensor or agent</strong> shows it. An agent enrolled
+   with 6.x keeps trying the old install's certificates and is refused.</li>
+<li><strong>Enter credentials again</strong>: device interrogation, cloud accounts, NetBox
+   and CMDB connections, notification channels and the AI provider.</li>
+<li><strong>Recreate your configuration</strong>: Scopes, custom policies, alert rules,
+   dashboards, approval rules and users. Nothing from 6.x is migrated, so no
+   stored filter or Scope written against a removed field survives either.</li>
+</ol>
+<p>The upgrade path starts again from 7.0.0: later 7.x releases upgrade from it.</p>
+<p><strong>Do not use the console's Update for this.</strong> The admin console of a 6.x
+install may offer 7.0.0 under <strong>Maintenance → About &amp; Updates</strong>. Do not click
+<strong>Update</strong>: the update stops at the schema migration and the 6.x release keeps
+serving, but nothing is upgraded. From 7.0.0 the console reads the lowest
+version each release upgrades from and refuses the update before anything
+runs, with the reason, under the <strong>Upgrade path</strong> check.</p>
+<h2 id="what-changed-for-users">What changed for users<a class="headerlink" href="#what-changed-for-users" title="Permanent link">&para;</a></h2>
+<h3 id="the-inventory-describes-your-policies-judge">The inventory describes; your policies judge<a class="headerlink" href="#the-inventory-describes-your-policies-judge" title="Permanent link">&para;</a></h3>
+<p>Until 6.x the inventory graded what it found: it stamped a 0–100 risk score on
+each crypto configuration and asset from a platform-wide algorithm catalogue,
+and built-in finding producers assigned severities from fixed rules that no
+tenant could read or change. In 7.0.0 the inventory records what was observed
+and grades none of it, and a severity exists only when a <strong>control</strong> in a
+policy you have active fails.</p>
+<ul>
+<li><strong>The baseline security policy.</strong> Every organization starts with <strong>Security
+  Best Practices</strong> on. It carries what the product judges by default, BP-001
+  to BP-102: transport cryptography and certificates, OT protocols, databases,
+  host cryptography, managed storage, vulnerabilities, Kubernetes,
+  configuration, end of life, drift and contradictions, and the inventory
+  record. See <a href="../../features/baseline-policy/">The baseline security policy</a>.</li>
+<li><strong>It is yours, in every edition.</strong> Turn any control off, change its severity
+  or threshold, add exceptions, or turn the whole baseline off to use Vista
+  Platform as an inventory that describes and does not judge. Every change is
+  recorded with who made it. Controls and thresholds need <code>compliance.update</code>;
+  turning a policy off needs <code>compliance.manage</code>.</li>
+<li><strong>Exceptions</strong> by organization, Scope or asset, with a reason and an optional
+  end date, from the control or from a finding. An exception keeps the control
+  evaluating and records the result as excepted; the fact is still shown. A
+  Kubernetes cluster is excepted through a Scope (<strong>Add exception → This
+  cluster</strong>). See <a href="../../features/policy-exceptions/">Policy exceptions</a>.</li>
+<li><strong>Every finding names its control.</strong> Findings are raised only by policy
+  controls, at the control's severity. The built-in producers are gone:</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Was (6.x producer / kind)</th>
+<th>Now judged by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>eol/*</code> (end of life)</td>
+<td>BP-050 to BP-058 (operating system and hardware, three thresholds each; installed software, BP-054 only)</td>
+</tr>
+<tr>
+<td><code>vulnerability/known_vulnerability</code></td>
+<td>BP-023 and BP-024 (critical and high CVSS ratings; medium and low are recorded, not judged by the baseline)</td>
+</tr>
+<tr>
+<td><code>configuration/plaintext_management</code>, <code>insecure_service_exposed</code></td>
+<td>BP-040 to BP-042</td>
+</tr>
+<tr>
+<td><code>drift/*</code>, <code>topology/cable_drift</code></td>
+<td>BP-060 to BP-070, over drift records</td>
+</tr>
+<tr>
+<td><code>hygiene/*</code> (inventory hygiene)</td>
+<td>BP-080 to BP-102</td>
+</tr>
+<tr>
+<td><code>kubernetes/*</code> (introduced in the 6.2 candidates)</td>
+<td>BP-030 to BP-038</td>
+</tr>
+<tr>
+<td><code>crypto/*</code> (weak configuration, weak certificate, quantum vulnerable)</td>
+<td>BP-001 to BP-022, Certificate Hygiene, Post-Quantum Readiness</td>
+</tr>
+</tbody>
+</table>
+<p>The optional Inventory Hygiene (IH-001 to IH-015) and Lifecycle (LC-001 to
+  LC-004) frameworks now read the same facts as the baseline rather than
+  counting another producer's findings. With both a baseline control and a
+  framework control active on one condition, you get one finding from each.
+- <strong>Some conditions raise several findings.</strong> Thresholds add up: an operating
+  system two years past end of life fails BP-050, BP-051 and BP-052, the worst
+  Critical. Vulnerabilities raise one finding per CVSS rating per installation.
+- <strong>No built-in risk score.</strong> An asset shows its worst open result across your
+  active policies (<strong>Critical violations</strong> … <strong>Informational violations</strong>), or
+  <strong>No open violations</strong>, <strong>Not assessed</strong>, <strong>Nothing to assess</strong>, <strong>Not
+  judged</strong> or <strong>Could not evaluate</strong>. The "Why this score" panel, the
+  "Assessed by" line and score columns are gone.
+- <strong>Named counts replace compliance percentages.</strong> A policy reports how many
+  controls are Satisfied, Satisfied with exceptions, Failed, Not assessed, Not
+  applicable, Disabled and Excepted. Severity no longer weights anything. The
+  dashboard's Compliance standing, the framework cards and the Posture trend
+  show counts. See <a href="../../features/framework-transparency/">Framework transparency</a>.
+- <strong>The algorithm reference is description.</strong> It keeps each algorithm's
+  family, primitive, security levels, post-quantum status and standards-body
+  deprecation status with its source. The strength rating, risk score and
+  per-framework notes are gone from the catalogue, the admin console and the
+  API. See <a href="../../features/algorithm-reference/">Algorithm reference</a>.
+- <strong>The algorithm controls judge the reference's status.</strong> BP-001, BP-003,
+  BP-006, BP-008, BP-009, BP-010, BP-018 and BP-019 read the lifecycle status
+  the algorithm reference holds for each component (current, deprecated,
+  obsolete) instead of a fixed list of names: obsolete fails at the control's
+  severity, deprecated one step lower, and a component the reference does not
+  know reads Not assessed. Changing a status, in a release or by your platform
+  administrator, re-judges every organization with no rescan. See
+  <a href="../../features/crypto-risks/#algorithm-status-comes-from-the-algorithm-reference">Cryptographic controls</a>.
+- <strong>Workflow does not change results.</strong> Resolving or suppressing a finding,
+  acknowledging an alert or closing a ticket never makes a failing control
+  pass. Use an exception, or turn the control off.
+- <strong>Previews are isolated.</strong> A framework you have not activated can preview
+  results in its framework browser; previews never raise findings, alerts or
+  tickets.</p>
+<h3 id="alerts">Alerts<a class="headerlink" href="#alerts" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>One policy alert per control per asset or cluster</strong>, listing the failing
+  subjects (the first ten by name). Forty vulnerable packages on one server are
+  one alert per failing control; five namespaces of one cluster are one alert
+  about the cluster. It opens once, resolves once, and is announced again only
+  when its severity rises. See <a href="../../features/remediation/#policy-alerts">Remediation → Policy alerts</a>.</li>
+<li><strong>The inventory record controls (BP-080 to BP-102, IH-001 to IH-015) raise
+  findings and no alerts.</strong></li>
+<li><strong>Removed alert types:</strong> end of life, known vulnerability, insecure
+  configuration, drift detected, compliance score drop, hygiene score drop,
+  asset risk dropped, crypto weakness and the per-finding compliance control
+  alert. A failing
+  control opens an <strong>Assessment violation</strong> alert instead.</li>
+</ul>
+<h3 id="scopes-clusters-and-tags">Scopes, clusters and tags<a class="headerlink" href="#scopes-clusters-and-tags" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Scope membership follows the inventory.</strong> A Scope that an exception uses is
+  refreshed every five minutes, and every Scope is refreshed when it is saved,
+  when an exception on it starts, and on <strong>Refresh now</strong>. A failed refresh
+  keeps the last good members and says so. See <a href="../../features/scopes/">Scopes</a>.</li>
+<li><strong>A cluster is a group.</strong> A Scope whose query names only cluster fields also
+  holds the clusters it matches, and <code>cluster.id</code> now selects every member
+  asset of a cluster (hypervisor hosts and Kubernetes nodes as well as VMs).</li>
+<li><strong>Tags from the Tags panel reach queries.</strong> <code>tag:&lt;name&gt;</code> now also matches a
+  tag added in an asset's or a cluster's <strong>Tags</strong> panel, in Inventory filters,
+  facets and Scopes. Clusters can be tagged.</li>
+</ul>
+<h3 id="drift">Drift<a class="headerlink" href="#drift" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Drift and contradictions are <strong>records</strong> on the asset. Review them in
+  <strong>Discovery → Review → Approvals → Drift</strong>, with the baseline beside what was
+  observed, and <strong>Accept as baseline</strong> a planned change (<code>compliance.update</code>).
+  Resolving the finding does not accept the change.</li>
+</ul>
+<h3 id="host-crypto-inventory">Host crypto inventory<a class="headerlink" href="#host-crypto-inventory" title="Permanent link">&para;</a></h3>
+<p>A device agent can describe the cryptography on its own host (certificates,
+private keys, keystores, SSH material, configured crypto, libraries and disk
+protection) on Linux, macOS and Windows, as posture only and never key material,
+in every edition. It is off by default: turn it on under <strong>Discovery → Sensors &amp;
+Agents</strong>. Results are on an asset's <strong>Host crypto</strong> tab and under <strong>Inventory →
+Cryptography → Keys and keystores</strong>. See <a href="../../inventory/host-crypto/">Host crypto
+inventory</a> and <a href="../../operate/security/host-crypto-collection/">Host crypto collection: privileges,
+bounds and data</a>.</p>
+<ul>
+<li><strong>Seven baseline controls judge it</strong>, all on by default: BP-016 to BP-020
+  (private-key exposure, default keystore passwords, key algorithms and sizes,
+  deprecated components in configurations, a configuration serving its named
+  certificate), <strong>BP-027 Host data volumes are encrypted at rest</strong> and <strong>BP-028
+  Keystores holding private keys require a password</strong>.</li>
+<li><strong>Encryption at rest is judged by default.</strong> A host with an unencrypted system,
+  data or swap volume fails BP-027 at High, and a PKCS#12 keystore that opens
+  without a password and holds a private or secret key fails BP-028 at High.
+  Expect High findings on hosts without disk encryption after the first
+  collections; turn a control off or add an exception for the hosts where that is
+  expected.</li>
+<li><strong>It needs device agents of the matching release.</strong> Older agents do not report
+  host crypto; an agent's <strong>Settings</strong> tab says when it does not support it.</li>
+</ul>
+<h3 id="code-and-service-cryptography">Code and service cryptography<a class="headerlink" href="#code-and-service-cryptography" title="Permanent link">&para;</a></h3>
+<p>Vista Platform now records the cryptography an application's code uses, from
+files your own tools produce; it never scans or clones source. In every edition:</p>
+<ul>
+<li><strong>Discovery → File Upload</strong> (formerly SBOM Upload; old links redirect) also
+  takes the cryptographic components of a CycloneDX 1.6 or 1.7 document (a
+  CBOM) and a SARIF 2.1.0 log from a code scanner. Key values, certificate
+  bodies, SARIF messages and code snippets are never stored.</li>
+<li><strong>Discovery → Code Sources</strong> issues upload-only <strong>pipeline tokens</strong> a build
+  job sends a CBOM, SBOM or SARIF file with, and shows each application's last
+  upload. Tokens do not expire; they are rotated or revoked by a Tenant
+  Administrator.</li>
+<li><strong>Inventory → Cryptography → Code</strong> and an application's <strong>Code</strong> tab list
+  what was reported, with the place in the code, and the <strong>crypto libraries</strong>
+  among an SBOM's dependencies with their catalogued PQC support, FIPS
+  validation and end of life.</li>
+<li><strong>Inventory → Organization → Services</strong> and a service's <strong>Cryptography</strong> tab
+  roll up the members' cryptography in Code, Host and Wire columns. A service a
+  person adds no longer waits in Approvals. <strong>CBOM scope for this service</strong>
+  creates a Scope of the service's members for a CBOM of just that service.</li>
+<li>The dashboard gains the <strong>Service cryptography</strong> and <strong>Crypto libraries by
+  PQC support</strong> widgets and a <strong>Service cryptography</strong> template.</li>
+<li><strong>Membership proposals.</strong> When an application's CBOM or SBOM arrives, the
+  service it belongs to (by the service's new <strong>Repository</strong> field, then by
+  name) and the hosts whose agents report its package are proposed in
+  <strong>Discovery → Approvals → Relationship proposals</strong>, each with a <strong>Why:</strong>
+  line. Nothing is linked without a person; a rejected pair is never proposed
+  again, and two matching services propose nothing.</li>
+</ul>
+<p>In the paid editions (the <code>connector_code_sources</code> lever), <strong>Discovery → Code
+Sources → Repository connections</strong> connects <strong>GitHub</strong>, on github.com or a
+GitHub Enterprise Server, from a pasted URL and a personal access token (one
+repository whoever owns it, an organisation's or personal account's
+repositories, or everything the token can read), and collects each chosen repository's dependency SBOM, its code scanning alerts on
+cryptography rules and its secret scanning alert types (never a secret value)
+on a schedule. An application it creates waits in Approvals as <strong>Declared from
+GitHub</strong>.</p>
+<p>The same card connects <strong>GitLab</strong> (a project, a group and its subgroups, a
+personal account, or every project the token's user is a member of), on
+gitlab.com or a self-managed GitLab, with a personal, group or project access token. For each
+chosen project it collects the dependency list as a CycloneDX SBOM, the SAST
+vulnerabilities on cryptography rules and the secret detection types (never a
+value, title or description). GitLab offers these on <strong>GitLab Ultimate</strong> only;
+below it the connection says so in plain words. An application it creates
+waits in Approvals as <strong>Declared from GitLab</strong>.</p>
+<p>It also connects <strong>SonarQube</strong>, on SonarQube Cloud (an organisation) or a
+SonarQube Server, with a user token. For each chosen project it collects the
+issues and security hotspots on cryptography rules, as the rule, its CWEs, the
+file, the line and SonarQube's state (never the message or the code).
+SonarQube reports no dependencies or key locations, so those are not read. An
+application it creates waits in Approvals as <strong>Declared from SonarQube</strong>.</p>
+<p>And it connects <strong>JFrog Xray</strong>, on a JFrog Platform, with an access token or API
+key. You choose <strong>builds</strong>; for each one's newest run it collects Xray's
+CycloneDX SBOM of the dependencies and, when the platform has JFrog's
+<strong>Advanced Security</strong> add-on, the type, file and line of the certificates and
+keys Xray found (never a value). Without the add-on the connection says so in
+plain words. Xray reports no code findings. An application it creates waits in
+Approvals as <strong>Declared from JFrog</strong>.</p>
+<p>All four connections have been tested against hand-written responses built
+from the vendors' documentation only, not yet against a live GitHub
+organisation, GitLab, SonarQube or JFrog Platform. Connections to other code
+tools are not in this release.</p>
+<p>See <a href="../../features/code-cryptography/">Code cryptography</a> and <a href="../../features/service-cryptography/">Service
+cryptography</a>.</p>
+<h3 id="recorded-and-not-judged-in-700">Recorded and not judged in 7.0.0<a class="headerlink" href="#recorded-and-not-judged-in-700" title="Permanent link">&para;</a></h3>
+<p>These facts are collected and shown, and no shipped control judges them yet:</p>
+<ul>
+<li>the cipher and authentication of wireless LANs;</li>
+<li>the algorithms, libraries and code-scanner findings reported from code,
+  and the secret, key and certificate types collected from GitHub, GitLab and
+  JFrog Xray;</li>
+</ul>
+<p>A custom policy can judge any fact its measurement types read.</p>
+<h3 id="also-new-since-61">Also new since 6.1<a class="headerlink" href="#also-new-since-61" title="Permanent link">&para;</a></h3>
+<p>The Kubernetes cluster inventory, host crypto inventory, Traefik on the cluster
+page and the other work of the 6.2 candidates ship in 7.0.0; they are listed in
+the CHANGELOG. Their conditions are judged by the baseline (Kubernetes BP-030
+to BP-038, host cryptography BP-016 to BP-020, BP-027 and BP-028) rather than by producers of
+their own.</p>
+<h3 id="the-console-a-slim-rail-and-a-home-page">The console: a slim rail and a Home page<a class="headerlink" href="#the-console-a-slim-rail-and-a-home-page" title="Permanent link">&para;</a></h3>
+<p>The tenant console's wide sidebar is replaced by a slim rail of icons, and
+signing in opens a new <strong>Home</strong> page instead of your default dashboard. Nothing
+moved between sections, and every page keeps its address.</p>
+<ul>
+<li><strong>The rail</strong> holds the logo, one icon for each of Dashboard, Discovery,
+  Inventory, Risk &amp; Compliance, Remediation and the Assistant, and your account
+  button at the foot. The section you are in is marked.</li>
+<li><strong>Section menus.</strong> Click a section's icon, or point at it for a moment, and
+  its menu opens over the page with the same groups and rows the sidebar had.
+  Pick a row and the page opens and the menu closes; Escape, a click elsewhere
+  or moving away closes it. On a touch screen, tap the icon.</li>
+<li><strong>Pin and Unpin.</strong> <strong>Pin</strong> at the top of a menu keeps the menu open beside the
+  page as you move around, which is the earlier layout for people who prefer
+  it; <strong>Unpin</strong> returns to menus that open over the page. Remembered in the
+  browser.</li>
+<li><strong>Home</strong> (<code>/home</code>; the logo, <code>/</code> and ⌘K <strong>Home</strong> all open it) holds links and
+  counts only, on one screen: a greeting with <strong>Needs you today</strong> (assets to
+  approve, failing controls across your active frameworks, overdue tickets),
+  the four journeys side by side, each with one number and up to four of its
+  pages, <strong>What Vista sees</strong> (network devices, hosts and cloud as one bar, and
+  source code), then <strong>Ask the assistant</strong> and your pinned dashboards. A number
+  that could not be loaded is a dash or is left out, never a zero; a framework
+  not yet assessed reads <strong>Not assessed</strong>. A count your role cannot open is not
+  shown.</li>
+<li><strong>Pinned dashboards.</strong> <strong>Pin to home</strong> in a dashboard's header, or <strong>Pin a
+  dashboard</strong> on Home, adds the board to Home, and the <strong>×</strong> beside it unpins
+  it. Your default board is pinned the first time you open Home. Pins are kept
+  in the browser you set them in, for your account; they do not follow you to
+  another browser or computer.</li>
+<li><strong>The account button</strong> opens the same menu the profile chip did (Getting
+  Started, My Profile, Settings, About, the theme switch, Sign out). Settings,
+  My Profile and the Assistant workspace list their pages or conversations in a
+  panel beside the rail, with <strong>Back to console</strong>.</li>
+<li><strong>Removed:</strong> the double arrow that hid the sidebar. <code>/dashboard</code> is no longer
+  where sign-in lands; it still opens your default board, from the Dashboard
+  menu or a bookmark.</li>
+</ul>
+<p>Known limits in 7.0.0: the <strong>Overdue tickets</strong> counter opens the Queue
+unfiltered (click the Queue's <strong>Overdue</strong> card), there is no Kubernetes
+entry under What Vista sees, and the Assistant shows no number. Detail:
+<a href="../../features/home-and-navigation/">Home and getting around the console</a>.</p>
+<h2 id="breaking-api-changes">Breaking API changes<a class="headerlink" href="#breaking-api-changes" title="Permanent link">&para;</a></h2>
+<p>Change any caller of the routes and fields below before you install 7.0.0.</p>
+<h3 id="removed-routes">Removed routes<a class="headerlink" href="#removed-routes" title="Permanent link">&para;</a></h3>
+<ul>
+<li>inventory-service: <code>GET /crypto-risks</code>, <code>/crypto-risks/summary</code>,
+  <code>/crypto-risks/{id}</code>, <code>/crypto-risks/export</code>; <code>GET /risk/summary</code>. Read
+  findings from compliance-engine, and posture from
+  <code>POST /assessment-posture/assets/query</code> and <code>/assessment-posture/summary</code>.</li>
+<li>inventory-service: <code>GET /crypto-inventory</code> (the unified inventory list with
+  its <code>risk_level</code> filter). List assets, certificates and crypto
+  configurations from their own routes.</li>
+<li>compliance-engine: <code>GET /compliance/score</code> (use <code>GET /compliance/counts</code>);
+  <code>GET /internal/tenant-posture</code>.</li>
+<li>compliance-engine: <code>GET /overrides</code>, <code>POST /overrides</code>,
+  <code>DELETE /overrides/{id}</code>, the earlier per-control "disregard" and severity
+  re-rating. No page called them, and a disregard had stopped changing a
+  result. Set a result aside with an exception instead (from the control, or
+  <strong>Start asset exception</strong> on a finding). Any override rows a 7.0 candidate
+  database still holds are dropped on upgrade.</li>
+</ul>
+<h3 id="removed-fields-and-parameters">Removed fields and parameters<a class="headerlink" href="#removed-fields-and-parameters" title="Permanent link">&para;</a></h3>
+<p><strong>inventory-service</strong></p>
+<ul>
+<li>Asset: <code>risk_score</code>, <code>risk_level</code>, <code>risk_assessed_by</code>, <code>highest_risk</code>.
+  Read the asset's posture from compliance-engine.</li>
+<li>Algorithm, <code>CreateAlgorithmRequest</code>, <code>UpdateAlgorithmRequest</code>: <code>strength</code>,
+  <code>risk_score</code>, <code>compliance_mappings</code>. <code>BatchRecommendationItem</code>: <code>strength</code>,
+  <code>risk_score</code>, <code>priority</code>.</li>
+<li>CryptoImplementation: <code>risk_score</code>, <code>risk_score_assessed</code>, <code>risk_level</code>,
+  <code>risk_factors</code>. CryptoComponentAssessment: <code>strength</code>, <code>risk_score</code>,
+  <code>risk_level</code>, <code>sets_score</code>.</li>
+<li>CryptoApplication: <code>risk_score</code>, <code>risk_level</code>; parameter
+  <code>GET /crypto-applications?risk_at_least</code>.</li>
+<li>ExternalConnection: <code>strength</code>, <code>weak_reasons</code>; parameter
+  <code>GET /external-connections?strength</code>. ExternalConnectionsSummary:
+  <code>weak_crypto</code>, <code>reassessment_required</code>.</li>
+<li>SoftwareInstall: <code>eol_severity</code>, <code>eol_finding_id</code>, <code>vulnerability_severity</code>,
+  <code>vulnerability_finding_id</code>. SoftwareProduct: <code>eol_severity</code>,
+  <code>vulnerability_severity</code>. <code>vulnerability_checked_at</code> is added. <code>eol_state</code>
+  keeps its values, but <code>end_of_life</code> now means the date has passed and
+  <code>supported</code> that it has not (no warning window); <code>none_known</code> in
+  <code>vulnerability_state</code> now requires a complete check.</li>
+<li>InterfacePosture: <code>assessed</code>, <code>weak_protocol</code>, <code>weakest_strength</code>,
+  <code>worst_configuration</code>, <code>worst_score</code>. AssetInterfacePosture: <code>open_findings</code>,
+  <code>top_finding</code>.</li>
+<li>Maps and relationships: <code>risk_score</code> and <code>risk_assessed</code> on <code>GraphNode</code>,
+  <code>NetworkMapAsset</code> and <code>RelationshipPeer</code>; <code>AssetCertificateLink.risk_score</code>.</li>
+<li>CI export (CMDB sync): <code>CIExportItem.risk_score</code>, <code>CIExportItem.risk_level</code>,
+  <code>CIExportPosture.risk_level</code>.</li>
+<li>PostureTrendPoint: <code>risk_index</code>, <code>high_risk</code>, <code>unknown_risk</code>,
+  <code>critical_findings</code>, <code>pqc_ready</code>, <code>pqc_total</code>, <code>total_assets</code>, <code>measured</code>,
+  <code>seeded</code>. The trend now returns labelled control and asset counts with
+  explicit gaps.</li>
+<li>VPN and wireless: <code>VpnAlgorithmAssessment.strength</code> and <code>risk_score</code>;
+  <code>Tunnel.weakest_component</code>; <code>algorithm_strength</code> and <code>algorithm_risk_score</code>
+  on <code>WirelessLan</code> and <code>WirelessLink</code>.</li>
+<li><code>SourceAssetResult</code>: <code>facts_error</code>, <code>discovery_source_error</code>.</li>
+<li>Sites and environments: <code>critical_findings</code>, <code>high_findings</code>,
+  <code>medium_findings</code>, <code>low_findings</code> on <code>SiteFindingSummaryRow</code> and
+  <code>EnvironmentSummary</code>.</li>
+<li>Network map, racks and connection history: <code>NetworkMapComponent.strength</code>;
+  <code>RackDevicePosture.weak_protocol</code>; <code>RackDeviceTopFinding.score</code>;
+  <code>ExternalConnectionHistory.previous_strength</code>, <code>new_strength</code>,
+  <code>previous_strength_legacy</code>, <code>new_strength_legacy</code> and
+  <code>strength_vocabulary_version</code>.</li>
+<li>Schemas removed: <code>UnifiedInventoryEntity</code>, <code>UnifiedInventorySummary</code>,
+  <code>UnifiedInventoryResponse</code>.</li>
+</ul>
+<p><strong>compliance-engine</strong></p>
+<ul>
+<li>Framework percentages and weights: <code>AvailableFramework.preview_score</code>,
+  <code>controls_passing</code>, <code>controls_failing</code>, <code>controls_not_assessed</code>,
+  <code>open_findings_controls</code>; <code>FrameworkStatusItem.compliance_percent</code> and its
+  <code>controls_*</code> counts; <code>FrameworkStatusDetail.compliance_percent</code>;
+  <code>FrameworkStatusResponse.overall_score</code>;
+  <code>FrameworkContextStatus.overall_score</code>; <code>TenantFramework.score</code>;
+  <code>BatchEvaluateResult.score</code> and its <code>controls_*</code> counts;
+  <code>MultiFrameworkEvaluationResult.score</code>; <code>ComplianceSummaryKPIs.score</code>,
+  <code>controls_total</code>, <code>controls_assessed</code>, <code>failing_controls</code>,
+  <code>not_assessed_controls</code>; <code>ComplianceSummaryFamily.pass</code>, <code>fail</code>,
+  <code>not_assessed</code>; <code>weight</code> on <code>ControlMeasurement</code>, <code>ControlMeasurementInput</code>
+  and <code>TenantControlMeasurement</code>. Each is replaced by a <code>controls</code> object of
+  named counts (<code>total</code>, <code>satisfied</code>, <code>satisfied_with_exceptions</code>, <code>failed</code>,
+  <code>not_assessed</code>, <code>not_applicable</code>, <code>disabled</code>, <code>excepted</code>, <code>assessed</code>,
+  <code>satisfied_total</code>, <code>incomplete</code>).</li>
+<li><code>ComplianceFinding.score</code>. A finding carries its control's <code>severity</code>.</li>
+<li>With the overrides: <code>ComplianceSummaryKPIs.overrides_active</code>,
+  <code>ComplianceSummaryControl.has_override</code>, <code>ControlDetailsResponse.overrides</code>,
+  and the <code>scenario_id</code> parameter of <code>GET /summary</code> and <code>GET /controls/{id}</code>
+  (a scenario changed nothing there except its overrides). A control's
+  <code>status_effective</code> and <code>severity_effective</code> now always equal the baseline
+  values; an exception is already part of the outcome. Schemas removed:
+  <code>Override</code>, <code>OverrideListResponse</code>, <code>OverrideMutationResponse</code>,
+  <code>CreateOverrideRequest</code>.</li>
+<li>Schemas removed: <code>ComplianceScoreResponse</code>, <code>FrameworkScoreDetail</code>,
+  <code>TenantPolicyScore</code>, <code>TenantPosture</code>.</li>
+</ul>
+<p><strong>device-interrogation-service</strong></p>
+<ul>
+<li><code>ExperimentalDatabaseState</code>: <code>risk_score</code>, <code>ssl_enabled</code>, <code>ssl_enforced</code>,
+  <code>ssl_version</code>, <code>ssl_cipher</code>, <code>password_encryption_method</code>; parameter
+  <code>GET /experimental/database-encryption?ssl_enabled</code>. Database transport and
+  encryption are now typed observations judged by BP-012 to BP-015.</li>
+<li><code>ExperimentalKmsKey.risk_score</code>; <code>ExperimentalSshKey.risk_score</code> and
+  <code>is_weak</code>; parameter <code>GET /experimental/ssh-keys?is_weak</code>.</li>
+</ul>
+<p><strong>cluster-sensor-service</strong></p>
+<ul>
+<li><code>DiscoveryFinding.risk_score</code>.</li>
+</ul>
+<p><strong>tenant-health-service</strong></p>
+<ul>
+<li><code>HealthMetrics.framework_score</code>, <code>HealthMetrics.open_findings</code>,
+  <code>HealthBreakdown.inventory_posture</code>. Operational health no longer reads
+  policy results.</li>
+</ul>
+<h3 id="changed-values">Changed values<a class="headerlink" href="#changed-values" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Finding producers.</strong> Findings carry producer <code>compliance</code> and kind
+  <code>control_noncompliant</code>, with <code>control_id</code>. The producers <code>eol</code>,
+  <code>vulnerability</code>, <code>configuration</code>, <code>drift</code>, <code>topology</code> and <code>hygiene</code> are
+  removed from the findings registry and from the query language's
+  <code>finding:(producer:…)</code> and <code>kind:</code> values, so a query naming them no longer
+  validates. The <code>crypto</code> and <code>wireless</code> producers are removed the same way.</li>
+<li><strong>Assessment subject types.</strong> compliance-engine's assessment subject and
+  target enums gain <code>software_install</code>, <code>endpoint</code>, <code>cluster</code>,
+  <code>kubernetes_namespace</code> and <code>kubernetes_workload</code>, and evidence gains the keys
+  those controls report.</li>
+<li><strong>Alert catalogue.</strong> <code>GET /alert-catalog</code> no longer returns
+  <code>end_of_life</code>, <code>known_vulnerability</code>, <code>insecure_configuration</code>,
+  <code>drift_detected</code>, <code>compliance_score_drop</code>, <code>hygiene_score_drop</code>,
+  <code>asset_risk_dropped</code>, <code>crypto_weakness</code> or <code>control_noncompliant</code>. Policy alerts are typed
+  <code>assessment_violation</code> and <code>assessment_cannot_evaluate</code>, one per control per
+  asset or cluster.</li>
+<li><strong>Query language.</strong> <code>cluster.id</code> selects every member asset of a cluster;
+  bare <code>tag:&lt;x&gt;</code> also matches named tags from the Tags panel.</li>
+<li><strong>Observations list.</strong> <code>GET /discovery/observations</code> returns one row per
+  device: an unresolved row stands for the observations in its
+  <code>observation_ids</code> (with <code>observation_count</code>, <code>sources</code>, <code>copies</code> and
+  <code>device_key</code>), and <code>total</code> and <code>counts</code> count rows. <code>needs</code> gains
+  <code>already_on_asset</code>, which <code>counts.all</code> and the default unresolved view leave
+  out; <code>group=network</code> returns <code>networks</code> cards for Needs a sensor.
+  <code>GET /identity/summary</code> reports <code>unresolved</code> in devices and adds
+  <code>already_on_asset</code>.</li>
+</ul>
+<h3 id="new-routes">New routes<a class="headerlink" href="#new-routes" title="Permanent link">&para;</a></h3>
+<ul>
+<li>compliance-engine: policy state and exceptions
+  (<code>/policy-states/{policyKind}/{policyId}</code>, <code>…/controls/{controlId}</code>,
+  <code>…/tests/{testId}</code>, <code>…/exceptions</code>, <code>…/exceptions/{intervalId}/end</code>,
+  <code>…/history</code>); posture (<code>/assessment-posture/summary</code>, <code>/batch</code>,
+  <code>/assets/query</code>, <code>/assets/summary</code>, <code>/assets/batch</code>); results
+  (<code>/assessment-results</code>, <code>/assets/{assetId}/assessment-results</code>,
+  <code>/certificates/{certificateId}/assessment-results</code>); previews
+  (<code>/assessment-previews/…</code>); <code>/compliance/counts</code>.</li>
+<li>inventory-service: <code>GET /drift-records</code>, <code>POST /drift-records/{id}/accept</code>;
+  the Kubernetes cluster and host crypto read routes; the code cryptography
+  reads (<code>/code-crypto/items</code>, <code>/code-crypto/facets</code>,
+  <code>/infrastructure-assets/{id}/code-crypto</code>); the service reads (<code>/services</code>,
+  <code>/services/{id}/cryptography</code>); <code>/code-crypto/libraries/summary</code>; pipeline tokens and uploads
+  (<code>/code-sources/pipeline-tokens…</code>, <code>/code-sources/pipeline-uploads</code>) and the
+  token-authenticated
+  <code>POST /code-sources/pipeline/upload</code>.</li>
+<li>integration-service (paid editions): the GitHub, GitLab, SonarQube and JFrog
+  Xray repository connections (<code>provider</code> <code>github</code>, <code>gitlab</code>, <code>sonarqube</code> or
+  <code>jfrog</code>; a connection cannot change it; <code>organization</code> may be empty for
+  GitHub, GitLab and a SonarQube Server and must be empty for JFrog; the preview
+  takes a pasted URL's <code>path</code> and answers <code>matched</code> and <code>organization</code>)
+  (<code>/connectors/code-sources/connections</code>, <code>…/{id}</code>, <code>…/{id}/test</code>,
+  <code>…/{id}/run</code>, <code>…/{id}/runs</code>, <code>/connectors/code-sources/repositories/preview</code>).
+  The SBOM upload result gains <code>membership_proposals</code>.</li>
+<li>cbom-service: <code>POST /scopes/{id}/membership/refresh</code>,
+  <code>POST /scopes/for-cluster</code>, <code>POST /scopes/for-service</code>.</li>
+<li>sensor-manager: the Kubernetes manifest, agent and enrolment routes.</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      &copy; 2026 Lakeshore Labs LLC. Vista Security is a brand of Lakeshore Labs LLC.
+    </div>
+  
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+    <a href="https://vistasecurity.io" target="_blank" rel="noopener" title="vistasecurity.io" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M351.9 280H161c2.9 64.5 17.2 123.9 37.5 167.4 11.4 24.5 23.7 41.8 35.1 52.4 11.2 10.5 18.9 12.2 22.9 12.2s11.7-1.7 22.9-12.2c11.4-10.6 23.7-28 35.1-52.4 20.3-43.5 34.6-102.9 37.5-167.4zm-191-48h190.9c-2.8-64.5-17.1-123.9-37.4-167.4-11.4-24.4-23.7-41.8-35.1-52.4C268.1 1.7 260.4 0 256.4 0s-11.7 1.7-22.9 12.2c-11.4 10.6-23.7 28-35.1 52.4-20.3 43.5-34.6 102.9-37.5 167.4m-48 0c3.5-85.6 25.6-165.1 57.9-217.3C78.7 47.3 10.9 131.2 1.5 232zM1.5 280c9.4 100.8 77.2 184.7 169.3 217.3-32.3-52.2-54.4-131.7-57.9-217.3zm398.4 0c-3.5 85.6-25.6 165.1-57.9 217.3 92.1-32.7 159.9-116.5 169.3-217.3zm111.4-48C501.9 131.2 434.1 47.3 342 14.7c32.3 52.2 54.4 131.7 57.9 217.3z"/></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="https://github.com/VistaSecurity/VistaPlatform-Distribution" target="_blank" rel="noopener" title="Vista Platform Core on GitHub" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.top", "navigation.indexes", "search.suggest", "content.code.copy"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
