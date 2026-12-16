@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
   "release": {
-    "tag": "v7.1.0",
-    "commit": "8d5973f29eca2b27b6ef7c0ce3bafe72a0c8192b",
-    "published_at": "2026-12-10T17:32:07Z",
-    "url": "https://github.com/VistaSecurity/VistaPlatform-Distribution/releases/tag/v7.1.0"
+    "tag": "v7.2.0",
+    "commit": "90d49c85652cad4a3be68df788c2056a72f9f7ef",
+    "published_at": "2026-12-15T18:14:05Z",
+    "url": "https://github.com/VistaSecurity/VistaPlatform-Distribution/releases/tag/v7.2.0"
   },
-  "generated_at": "2026-12-10T17:32:07Z",
-  "run_url": "https://github.com/VistaSecurity/VistaPlatform-Distribution/releases/tag/v7.1.0",
+  "generated_at": "2026-12-15T18:14:05Z",
+  "run_url": "https://github.com/VistaSecurity/VistaPlatform-Distribution/releases/tag/v7.2.0",
   "groups": [
     {
       "id": "deploy_operate",
@@ -764,7 +764,7 @@
       "id": "ai_conversations",
       "group": "discover_inventory",
       "name": "Assistant conversation history",
-      "summary": "Keep Ask conversations, refine the previous answer with a follow-up, and reopen them from a History tab; off by default, retention bounded.",
+      "summary": "Keep Ask conversations, refine the previous answer with a follow-up, and reopen them from a History tab; on by default, retention bounded.",
       "status": "available",
       "edition": "enterprise",
       "docs_url": "https://docs.vistasecurity.io/features/ai-assistant/"
