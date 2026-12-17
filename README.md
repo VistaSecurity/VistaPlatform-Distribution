@@ -1,5 +1,14 @@
 # Vista Platform
 
+[![Vista Platform: know where your cryptography lives](assets/banner.svg)](https://www.vistasecurity.io)
+
+[![Release](https://img.shields.io/github/v/release/VistaSecurity/VistaPlatform-Distribution?label=release&color=3772fe)](https://github.com/VistaSecurity/VistaPlatform-Distribution/releases)
+[![Core: free of charge](https://img.shields.io/badge/Core-free%20of%20charge-8dd9d1)](TERMS.md)
+[![Signed with Sigstore](https://img.shields.io/badge/releases-signed%20with%20Sigstore-8dd9d1)](VERIFY.md)
+[![Documentation](https://img.shields.io/badge/docs-docs.vistasecurity.io-3772fe)](https://docs.vistasecurity.io)
+
+[Install](INSTALL.md) ◆ [Verify](VERIFY.md) ◆ [Documentation](https://docs.vistasecurity.io) ◆ [Releases](https://github.com/VistaSecurity/VistaPlatform-Distribution/releases) ◆ [Agents](https://github.com/VistaSecurity/VistaPlatform-Agents)
+
 **Find every piece of cryptography in your estate, and prove what it is.**
 
 Vista Platform discovers cryptographic assets across your network, builds an
