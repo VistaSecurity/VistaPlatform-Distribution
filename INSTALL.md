@@ -131,7 +131,9 @@ seeded "must change password": a session signed in with the default can set a
 new password and do nothing else, and the services enforce that, not just the
 UI. The `.invalid` domain (RFC 6761) never resolves, so password-reset mail to
 them goes nowhere: rotate on first sign-in, then create your own platform
-administrator under a real address (**Staff & Access → Staff**).
+administrator under a real address (**Staff & Access → Staff**). Make it a
+**Super Administrator**: platform alerts by email go to every active super
+administrator, so until one has a real address they reach nobody.
 
 ### Upgrade
 
