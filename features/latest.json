@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
   "release": {
-    "tag": "v7.3.1",
-    "commit": "3307e726c486d84ed76b333a4c9b8f645ac5b608",
-    "published_at": "2026-12-26T15:03:18Z",
-    "url": "https://github.com/VistaSecurity/VistaPlatform-Distribution/releases/tag/v7.3.1"
+    "tag": "v7.3.2",
+    "commit": "a93e36cff433ec2a2e4f335abaff4d92844a718a",
+    "published_at": "2026-12-28T19:49:56Z",
+    "url": "https://github.com/VistaSecurity/VistaPlatform-Distribution/releases/tag/v7.3.2"
   },
-  "generated_at": "2026-12-26T15:03:18Z",
-  "run_url": "https://github.com/VistaSecurity/VistaPlatform-Distribution/releases/tag/v7.3.1",
+  "generated_at": "2026-12-28T19:49:56Z",
+  "run_url": "https://github.com/VistaSecurity/VistaPlatform-Distribution/releases/tag/v7.3.2",
   "groups": [
     {
       "id": "deploy_operate",
